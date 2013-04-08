@@ -2,7 +2,7 @@
 1. Put `calladmin_ts3.smx` in your `../addons/sourcemod/plugins` directory  
 2. Load the plugin or change the map, the plugin will create an file named `plugin.calladmin_ts3.cfg` in your `../cfg/sourcemod` folder  
 3. Edit the config to your purposes  
-4. Setup the [Ts3-Script](Ts3-Script)
+4. Setup the [Webscript-Installation](Webscript-Installation) (don't skip the ts3folder)
 5. You're done
 
 ## Requirements
