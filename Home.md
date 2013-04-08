@@ -8,5 +8,5 @@ Welcome to the CallAdmin wiki!
 * [Ts3module-Installation](https://github.com/Impact123/CallAdmin/wiki/Ts3module-Installation) - Install the ts3module plugin
 
 ## For developers
-* [Plugin-API](Plugin-API) - Extending the plugin
+* [Plugin-API](https://github.com/Impact123/CallAdmin/wiki/Plugin-API) - Extending the plugin
 
