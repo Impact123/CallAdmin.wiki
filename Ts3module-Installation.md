@@ -7,4 +7,4 @@
 
 ## Requirements
 * The base calladmin plugin
-* The [Socket extension](http://forums.alliedmods.net/showthread.php?t=67640) to be installed
+* The [Socket extension](http://forums.alliedmods.net/showthread.php?t=67640)
