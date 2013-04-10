@@ -11,7 +11,7 @@ Lets pretend you want to add another service to put informations to when an repo
         // Send this data to an emailaddress
     }
 
-Lets pretend you want to add immunity for admins.  
+Lets pretend you want to add immunity for admins (Clientselection).  
 
 	public Action:CallAdmin_OnDrawTarget(client, target)
 	{
