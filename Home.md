@@ -12,4 +12,4 @@ Welcome to the CallAdmin wiki!
 ## For Developers
 * [Plugin-API](https://github.com/Impact123/CallAdmin/wiki/Plugin-API) - Extend the plugin and/or write a module
 
-## [Pictures](https://github.com/Impact123/CallAdmin/wiki/Plugin-API)
+# [Pictures](https://github.com/Impact123/CallAdmin/wiki/Pictures)
