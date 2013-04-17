@@ -1,5 +1,6 @@
-## Sourcemod inGame
 
+## Sourcemod inGame  
+  
 **Admins available**  
 ![Admins available](http://plugins.gugyclan.eu/calladmin/screenshots/calladmin_adminsavailable.jpg)  
 
@@ -26,3 +27,27 @@
  
 **Spam Protection**  
 ![Spam Protection](http://plugins.gugyclan.eu/calladmin/screenshots/2013-03-20_00010.jpg)  
+
+
+## Client
+  
+**Main Window**  
+![Main Window](http://plugins.gugyclan.eu/calladmin/screenshots/Main.jpg)  
+
+**Setting Window**  
+![Setting Window](http://plugins.gugyclan.eu/calladmin/screenshots/Settings.jpg)  
+
+**Trackers Window**  
+![TrackersWindow](http://plugins.gugyclan.eu/calladmin/screenshots/Trackers.jpg)  
+
+**Log Window**  
+![Log Window](http://plugins.gugyclan.eu/calladmin/screenshots/Log.jpg)  
+
+**About Window**  
+![About Window](http://plugins.gugyclan.eu/calladmin/screenshots/About.jpg) 
+ 
+**Call Window**  
+![Call Window](http://plugins.gugyclan.eu/calladmin/screenshots/Call.jpg)  
+
+**Taskbar**  
+![Taskbar](http://plugins.gugyclan.eu/calladmin/screenshots/Taskbar.jpg) 
