@@ -7,7 +7,7 @@ Here are some common problems and the suggestion on how to inspect and fix them.
 This error happens if the plugin couldn't find a section with the key `CallAdmin` in your `databases.cfg`
 
 ### What does the message 'ConErr: ...' iny my logs mean?  
-This error happens if the plugin couldn't connect to your database with the data provided in the `databases.conf`.  
+This error happens if the plugin couldn't connect to your database with the data provided in the `databases.cfg`.  
 This can have multiple reasons: Wrong data supplied, database doesn't allow the connection etc.  
 
 ### What does the message 'QueryErr: ...' iny my logs mean?  
@@ -40,4 +40,3 @@ Be sure to add the IP of your webserver to the whitelist of your TS3 server.
 
 
 ## Client
-
