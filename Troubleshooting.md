@@ -37,3 +37,7 @@ See the section about `DB_RETRIEVE_FAILURE` above.
 ### The webserver keeps being banned from the ts3server, what should i do?  
 Be sure to add the IP of your webserver to the whitelist of your TS3 server.
 
+
+
+## Client
+
