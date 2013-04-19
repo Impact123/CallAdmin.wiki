@@ -7,7 +7,7 @@ Welcome to the CallAdmin wiki!
 * [Webscript Installation](https://github.com/Impact123/CallAdmin/wiki/Webscript-Installation) - Download and Install the webscripts for the calladmin plugin
 * [Client Installation](https://github.com/Impact123/CallAdmin/wiki/Client-Installation) - Download and Install the Client
 * [Ts3module Installation](https://github.com/Impact123/CallAdmin/wiki/Ts3module-Installation) - Download and Install the TS3 module
-* [Configure admin access](https://github.com/Impact123/CallAdmin/wiki/Configure-Admins)
+* [Configure admin access](https://github.com/Impact123/CallAdmin/wiki/Configure-Admins) - Configure who will be recognized as admin
 * [Troubleshooting](https://github.com/Impact123/CallAdmin/wiki/Troubleshooting) - Inspect and fix common problems
 * [Pictures](https://github.com/Impact123/CallAdmin/wiki/Pictures) - Look at some pictures to get an impression of the system
 
