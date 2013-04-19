@@ -18,6 +18,20 @@ See the section about `QueryErr` above.
 
 
 ## Webscript
+### What does the message 'APP_AUTH_FAILURE' mean?  
+This error happens if there was no (depending on configuration) or a wrong/invalid key supplied.
+
+### What does the message 'DB_CONNECT_FAILURE' mean?  
+This error happens if the webserver couldn't connect to your database with the data provided in the `app.config.php`.
+
+### What does the message 'DB_RETRIEVE_FAILURE' mean?  
+This error happens if the webserver couldn't query the database correctly.
+
+### What does the message 'DB_UPDATE_FAILURE' mean?  
+See the section about `DB_RETRIEVE_FAILURE` above.
+
+
+
 
 ## Ts3module
 ### The webserver keeps being banned from the ts3server, what should i do?  
