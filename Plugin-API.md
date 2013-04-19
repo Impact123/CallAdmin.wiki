@@ -2,8 +2,9 @@
 
 The plugin is build very modular, it has multiple forwards and natives you can use to interact with it.  
 The idea behind this was to have an better overview of the existing code, thus making changes easier.  
-Of course these features can be used by any other plugin, here are some examples.    
- 
+Of course these features can be used by any other plugin, here are some examples.  
+
+## Catching reports
 Lets pretend you want to add another service to put informations to when an report was sent, for example send an email.  
 
     public CallAdmin_OnReportPost(client, target, const String:reason[])
@@ -11,7 +12,8 @@ Lets pretend you want to add another service to put informations to when an repo
         // Send this data to an emailaddress
     }
 
-Lets pretend you want to add immunity for admins (Clientselection).  
+## Catch client selection
+Lets pretend you want to add immunity for admins, so they can't be selected within the client selection menu.  
 
 	public Action:CallAdmin_OnDrawTarget(client, target)
 	{
