@@ -3,17 +3,17 @@ Sometimes the installlation process doesn't work out for you how it should.
 Here are some common problems and the suggestion on how to inspect and fix them.  
 
 ## Plugin
-### What does the message 'Couldn't find database config' iny my logs mean?  
+### What does the message 'Couldn't find database config' in my logs mean?  
 This error happens if the plugin couldn't find a section with the key `CallAdmin` in your `databases.cfg`
 
-### What does the message 'ConErr: ...' iny my logs mean?  
+### What does the message 'ConErr: ...' in my logs mean?  
 This error happens if the plugin couldn't connect to your database with the data provided in the `databases.cfg`.  
 This can have multiple reasons: Wrong data supplied, database doesn't allow the connection etc.  
 
-### What does the message 'QueryErr: ...' iny my logs mean?  
+### What does the message 'QueryErr: ...' in my logs mean?  
 This error happens if the plugin couldn't query the database correctly.  
 
-### What does the message 'CurrentTrackersErr: ...' iny my logs mean?  
+### What does the message 'CurrentTrackersErr: ...' in my logs mean?  
 See the section about `QueryErr` above.
 
 
