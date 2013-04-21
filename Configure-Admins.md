@@ -22,7 +22,7 @@ If you need more flexibility you can override access per group in `configs/admin
  
 		    "Overrides"
 		    {
-                        "smacbans_admin"        "allow"
+                        "sm_calladmin_admin"        "allow"
 		    }
 	    }
     }
