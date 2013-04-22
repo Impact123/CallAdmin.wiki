@@ -1,5 +1,4 @@
 # Steammodule-Installation
-This documents the installation of the steam module, which is not yet released.  
 
 ## Preparation
 Before you can install the Steammodule you have to prepare some things.  
