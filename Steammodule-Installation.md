@@ -1,5 +1,5 @@
 # Steammodule-Installation
-This documents the installation if the steam module, which is not yet released.  
+This documents the installation of the steam module, which is not yet released.  
 
 ## Preparation
 Before you can install the Steammodule you have to prepare some things.  
@@ -19,7 +19,8 @@ Before you can install the Steammodule you have to prepare some things.
 4. Edit the config to your purposes  
 5. Open up `calladmin_steam_steamidlist.cfg` in your `../sourcemod/configs` folder and add all steamids of your admins  
 6. Open up `calladmin_steam_groupidlist.cfg` in your `../sourcemod/configs` folder and add the name of your group (optional)  
-7. You're done
+7. Reload the plugin, in order to let the plugin reload the configs 
+8. You're done
 
 ## Requirements
 * The base calladmin plugin
