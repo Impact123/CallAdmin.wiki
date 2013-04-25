@@ -12,6 +12,7 @@ Welcome to the CallAdmin wiki!
 * [Configure admin access](https://github.com/Impact123/CallAdmin/wiki/Configure-Admins) - Configure who will be recognized as admin
 * [Troubleshooting](https://github.com/Impact123/CallAdmin/wiki/Troubleshooting) - Inspect and fix common problems
 * [Pictures](https://github.com/Impact123/CallAdmin/wiki/Pictures) - Look at some pictures to get an impression of the system
+* [Changelog](https://github.com/Impact123/CallAdmin/wiki/Changelog) - See what changed between versions 
 
 ## For Developers
 * [Plugin-API](https://github.com/Impact123/CallAdmin/wiki/Plugin-API) - Extend the plugin, write a module or use the API
