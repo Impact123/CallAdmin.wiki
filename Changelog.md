@@ -1,8 +1,8 @@
 # Plugin
 ## 0.1.1A
-* Fixing bug that client can select replay clients
-* Fixing bug that reports won't be send when admin_action is block, wheter or not admins are available
-* Added a fallback to default database config if key CallAdmin doesn't exist
+* Fixing bug that clients can select replay clients
+* Fixing bug that reports won't be send when admin_action is block, whether or not admins are available
+* Added a fallback to the default database config if key CallAdmin doesn't exist
 
 
 # Webscript
