@@ -1,4 +1,28 @@
 # Ts3module-Installation
+The Ts3module allows you to forward calls to your teamspeak3 server.  
+
+
+## Preparation
+Before you can install the Ts3moduke you have to prepare some things. 
+
+* Be sure that your webserver is whitelisted, [this document](http://media.teamspeak.com/ts3_literature/TeamSpeak%203%20Server%20Query%20Manual.pdf) describes the process on page #6
+
+### Find admin uids
+You need to know the uids of your admins, in order to write them into the config file.  
+First you need to connect to your ts3server, the following pictures show the further process.  
+If you know a better way, please let us know ;)    
+
+**Click the server groups tab, or press Strg + F1**  
+![http://plugins.gugyclan.eu/calladmin/screenshots/wiki/ts3_groupselect.jpg](http://plugins.gugyclan.eu/calladmin/screenshots/wiki/ts3_group.jpg)
+
+**Select the group your admins are members of**  
+![http://plugins.gugyclan.eu/calladmin/screenshots/wiki/ts3_groupselect.jpg](http://plugins.gugyclan.eu/calladmin/screenshots/wiki/ts3_groupselect.jpg)  
+
+**Select your admin and copy his uid**  
+![http://plugins.gugyclan.eu/calladmin/screenshots/wiki/ts3_clientselect.jpg](http://plugins.gugyclan.eu/calladmin/screenshots/wiki/ts3_clientselect.jpg)
+
+
+## Installation
 1. Put `calladmin_ts3.smx` in your `../addons/sourcemod/plugins` directory  
 2. Load the plugin or change the map, the plugin will create an file named `plugin.calladmin_ts3.cfg` in your `../cfg/sourcemod` folder  
 3. Edit the config to your purposes  
@@ -8,4 +32,5 @@
 
 ## Requirements
 * The base calladmin plugin
+* The calladmin ts3 webscript
 * The [Socket extension](http://forums.alliedmods.net/showthread.php?t=67640)
