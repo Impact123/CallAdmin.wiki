@@ -28,5 +28,5 @@ Welcome to the CallAdmin Wiki!
   
 
 ## For Developers
-* [**Plugin-API**](https://github.com/Impact123/CallAdmin/wiki/Plugin-API)  
+* [**Plugin API**](https://github.com/Impact123/CallAdmin/wiki/Plugin-API)  
     * Extend the plugin, write a module or use the API
