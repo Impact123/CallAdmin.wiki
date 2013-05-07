@@ -1,4 +1,6 @@
 # Steammodule-Installation
+The Steammodule allows you to forward calls to your admins via steam messgaes. 
+
 
 ## Preparation
 Before you can install the Steammodule you have to prepare some things.  
