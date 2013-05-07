@@ -19,7 +19,7 @@ Welcome to the CallAdmin Wiki!
     * Download and Install the webscripts for the calladmin plugin
 * [**Windows Client**](https://github.com/Impact123/CallAdmin/wiki/Client-Installation)  
     * Download and Install the Client
-* [**TS3 Modul**](https://github.com/Impact123/CallAdmin/wiki/Ts3module-Installation)  
+* [**TS3 Module**](https://github.com/Impact123/CallAdmin/wiki/Ts3module-Installation)  
     * Download and Install the TS3 module
 * [**Steam Module**](https://github.com/Impact123/CallAdmin/wiki/Steammodule-Installation) 
     * Download and Install the Steam module
