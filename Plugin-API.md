@@ -27,5 +27,5 @@ Lets pretend you want to add immunity for admins, so they can't be selected with
 	}
 
 ## Further reading
-You can take a look at our `calladmin_test.sp` file to see some more examples (thought it wasn't written as an example).  
+You can take a look at our `calladmin_test.sp` file to see some more examples (it doesn't cover all functions though).  
 Before you actually use the features, you should take a look at the includefile.
