@@ -17,7 +17,8 @@ On this page you can see what has (or will be) changed between versions.
 
 
 ## 0.1.2A
-* `Plugin` Fixing bug that no clients are available
+* `Plugin` Fixing bug that no clients are available  
+
 [Compare changes from 0.1.1A to 0.1.2A](https://github.com/Impact123/CallAdmin/compare/0.1.1A...0.1.2A)
 
 ## 0.1.1A
