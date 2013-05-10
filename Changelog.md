@@ -1,5 +1,5 @@
 # Changelog
-On this page you can see what has (or will change) betweeen versions.  
+On this page you can see what has (or will be) changed between versions.  
 
 
 ## 0.1.3A (Not yet released)
