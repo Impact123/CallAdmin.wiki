@@ -1,17 +1,25 @@
 # Changelog
+On this page you can see what has (or will change) betweeen versions.  
 
 
-## Plugin
-### 0.1.2A
-* Fixing bug that no clients are available
+## 0.1.3A (Not yet released)
+* `Plugin` Added command sm_calladmin as a alternative to sm_call
+* `Plugin-Api` Added native ReportClient
+* `Plugin-Api` Added forward OnServerDataChanged
+* `Plugin` Deprecated phrases NoTrackers and AdminsAvailable 
+* `Plugin` Splitted mysql functionality into mysql-module
+* `Plugin` Added module mysql
+* `Plugin` Added convar sm_calladmin_reporttime
+* `Plugin` Added pseudo forward OnRequestTrackersCountRefresh
+* `Plugin-Api` Added support for non client reports
+* `Plugin` Implemented persistant storage of antispam timestamps via clientprefs
+* `Plugin-Steam` Fixed that windows line endings weren't being removed
 
-### 0.1.1A
-* Fixing bug that clients can select replay clients
-* Fixing bug that reports won't be send when admin_action is block, whether or not admins are available
-* Added a fallback to the default database config if key CallAdmin doesn't exist
 
+## 0.1.2A
+* `Plugin` Fixing bug that no clients are available
 
-## Webscript
-
-
-## Client
+## 0.1.1A
+* `Plugin` Fixing bug that clients can select replay clients
+* `Plugin` Fixing bug that reports won't be send when admin_action is block, whether or not admins are available
+* `Plugin` Added a fallback to the default database config if key CallAdmin doesn't exist
