@@ -8,11 +8,11 @@ On this page you can see what has (or will be) changed between versions.
 * `Plugin` Splitted mysql functionality into mysql-module
 * `Plugin` Added module mysql
 * `Plugin` Added convar sm_calladmin_reporttime
-* `Plugin` Added pseudo forward OnRequestTrackersCountRefresh
 * `Plugin` Implemented persistant storage of antispam timestamps via clientprefs
 * `Plugin-Api` Added native ReportClient
 * `Plugin-Api` Added forward OnServerDataChanged
 * `Plugin-Api` Added support for non client reports
+* `Plugin-Api` Added pseudo forward OnRequestTrackersCountRefresh
 * `Plugin-Steam` Fixed that windows line endings weren't being removed
 * `Plugin-Ts3` Added support for TrackerCount
 
