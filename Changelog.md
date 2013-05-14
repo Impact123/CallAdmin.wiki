@@ -4,16 +4,17 @@ On this page you can see what has (or will be) changed between versions.
 
 ## 0.1.3A (Not yet released)
 * `Plugin` Added command sm_calladmin as a alternative to sm_call
-* `Plugin-Api` Added native ReportClient
-* `Plugin-Api` Added forward OnServerDataChanged
 * `Plugin` Deprecated phrases NoTrackers and AdminsAvailable 
 * `Plugin` Splitted mysql functionality into mysql-module
 * `Plugin` Added module mysql
 * `Plugin` Added convar sm_calladmin_reporttime
 * `Plugin` Added pseudo forward OnRequestTrackersCountRefresh
-* `Plugin-Api` Added support for non client reports
 * `Plugin` Implemented persistant storage of antispam timestamps via clientprefs
+* `Plugin-Api` Added native ReportClient
+* `Plugin-Api` Added forward OnServerDataChanged
+* `Plugin-Api` Added support for non client reports
 * `Plugin-Steam` Fixed that windows line endings weren't being removed
+* `Plugin-Ts3` Added support for TrackerCount
 
 
 ## 0.1.2A
