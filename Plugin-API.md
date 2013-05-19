@@ -64,8 +64,11 @@ public CallAdmin_OnReportPost(client, target, const String:reason[])
 	// Send this data to an email address
 }
 ````
+You don't have to verify if a client is valid, though it can't hurt.  
+Just be sure that you check if the caller is `REPORTER_CONSOLE`, see the existing modules to learn how.  
 
-## Catch client selection
+
+## Catching client selection
 Lets pretend you want to add immunity for admins, so they can't be selected within the client selection menu.  
 
 ````
@@ -80,6 +83,32 @@ public Action:CallAdmin_OnDrawTarget(client, target)
 	return Plugin_Continue;
 }
 ````
+
+## Initiating a report call
+Since v0.1.3 you can initiate own report calls which will be forwarded to all modules.  
+Because none of the modules use this functionality yet, we show you an example.  
+
+````
+SomeCoolFunction(client, target, const String:reason[])
+{
+	new bool:success;
+	
+	// It's important that we set the client to REPORTER_CONSOLE if it's not a real client
+	// You should go ahead and enhance this check, for the sake of this example it's okay
+	if(!client)
+	{
+		client = REPORTER_CONSOLE;
+	}
+	
+	
+	// Do the actual call and retrieve the result
+	success = CallAdmin_ReportClient(client, target, reason)
+	
+	// Use the result further
+}
+
+````
+
 
 ## Further reading
 You can take a look at our `calladmin_test.sp` file to see some more examples (it doesn't cover all functions though).  
