@@ -2,7 +2,7 @@
 On this page you can see what has (or will be) changed between versions.  
 
 ## Development version
-We don't push often to master, thus you may think we don't enhance further, this is not true.  
+We don't push often to master, thus you may think we don't enhance further.  
 We develop on so called `feature branches` and merge them into master on release.    
 If you want to see what has changed since the last release you can go [here](https://github.com/Impact123/CallAdmin/branches) and click `compare` on the `development` or another branch.  
 
