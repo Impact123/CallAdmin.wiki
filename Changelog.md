@@ -14,12 +14,13 @@ If you want to see what has changed since the last release you can go [here](htt
 * `Plugin` Added module mysql
 * `Plugin` Added convar sm_calladmin_reporttime
 * `Plugin` Implemented persistant storage of antispam timestamps via clientprefs
+* `Plugin-Steam` Fixed that windows line endings weren't being removed
+* `Plugin-Ts3` Added support for TrackerCount
 * `Plugin-Api` Added native ReportClient
 * `Plugin-Api` Added forward OnServerDataChanged
 * `Plugin-Api` Added support for non client reports
 * `Plugin-Api` Added pseudo forward OnRequestTrackersCountRefresh
-* `Plugin-Steam` Fixed that windows line endings weren't being removed
-* `Plugin-Ts3` Added support for TrackerCount
+* `Plugin-Api` Added forward OnReportPre to block calls
 
 
 ## 0.1.2A
