@@ -16,6 +16,7 @@ If you want to see what has changed since the last release you can go [here](htt
 * `Plugin` Implemented persistant storage of antispam timestamps via clientprefs
 * `Plugin-Steam` Fixed that windows line endings weren't being removed
 * `Plugin-Ts3` Added support for TrackerCount
+* `Plugin-Usermanager` Added usermanager module
 * `Plugin-Api` Added native ReportClient
 * `Plugin-Api` Added forward OnServerDataChanged
 * `Plugin-Api` Added support for non client reports
