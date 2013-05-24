@@ -3,6 +3,7 @@
 The plugin is build very modular, it has multiple forwards and natives you can use to interact with it.  
 The idea behind this was to have an better overview of the existing code, thus making changes easier.  
 Of course these features can be used by any other plugin, here are some examples, tips and important informations.  
+Please note that some of the functions presented here might not have been released to public yet.  
 
 ## Require as optional
 Sometimes you want to have calladmin as a optional dependency, therefore the plugin registers a library you can check for.  
@@ -55,8 +56,27 @@ stock NativeExists(const String:name[])
 ````
 
 
+## Blocking reports
+Lets pretend you want to only want to only allow players with a specific flag or override to report another player.  
+
+````
+public Action:CallAdmin_OnReportPre(client, target, const String:reason[])
+{
+	// Nope
+	if(!CheckCommandAccess(target, "my_immunity_override", ADMFLAG_GENERIC, false))
+	{
+		return Plugin_Handled;
+	}
+	
+	return Plugin_Continue;
+}
+````
+You don't have to verify if a client is valid, though it can't hurt.  
+ 
+
+
 ## Catching reports
-Lets pretend you want to add another service to put informations to when an report was sent, for example send an email.  
+Lets pretend you want to send an email when a report was sent.  
 
 ````
 public CallAdmin_OnReportPost(client, target, const String:reason[])
