@@ -14,6 +14,9 @@ If you want to see what has changed since the last release you can go [here](htt
 * `Plugin` Added module mysql
 * `Plugin` Added convar sm_calladmin_reporttime
 * `Plugin` Implemented persistant storage of antispam timestamps via clientprefs
+* `Plugin` Implemented support for an unlimited amount of reasons via a configfile
+* `Plugin` Removed convar `sm_calladmin_reasons`
+* `Plugin` Increased reason size from 48 to 128`
 * `Plugin-Steam` Fixed that windows line endings weren't being removed
 * `Plugin-Ts3` Added support for TrackerCount
 * `Plugin-Usermanager` Added usermanager module
@@ -22,6 +25,7 @@ If you want to see what has changed since the last release you can go [here](htt
 * `Plugin-Api` Added support for non client reports
 * `Plugin-Api` Added pseudo forward OnRequestTrackersCountRefresh
 * `Plugin-Api` Added forward OnReportPre to block calls
+* `Plugin-Api` Added native LogMessage
 
 
 ## 0.1.2A
