@@ -57,7 +57,7 @@ stock NativeExists(const String:name[])
 
 
 ## Blocking reports
-Lets pretend you want to only want to only allow players with a specific flag or override to report another player.  
+Lets pretend you want to only allow players with a specific flag or override to report another player.  
 
 ````
 public Action:CallAdmin_OnReportPre(client, target, const String:reason[])
@@ -72,7 +72,7 @@ public Action:CallAdmin_OnReportPre(client, target, const String:reason[])
 }
 ````
 You don't have to verify if a client is valid, though it can't hurt.  
- 
+Just be sure that you check if the caller is `REPORTER_CONSOLE`, see the existing modules to learn how.   
 
 
 ## Catching reports
