@@ -30,3 +30,5 @@ Welcome to the CallAdmin Wiki!
 ## For Developers
 * [**Plugin API**](https://github.com/Impact123/CallAdmin/wiki/Plugin-API)  
     * Extend the plugin, write a module or use the API
+* [**Usermanager API**](https://github.com/Impact123/CallAdmin/wiki/Usermanager-API)  
+    * A simple wrapper to blacklist players or make them immune to calls
