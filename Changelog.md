@@ -27,6 +27,10 @@ If you want to see what has changed since the last release you can go [here](htt
 * `Plugin-Api` Added pseudo forward OnRequestTrackersCountRefresh
 * `Plugin-Api` Added forward OnReportPre to block calls
 * `Plugin-Api` Added native LogMessage
+* `Plugin-Mysql` Added new table `*_Settings` to store versionnumbers etc
+* `Plugin-Mysql` Added support for automatic database upgrades
+* `Plugin-Mysql` Added support for serverkeys
+* `Webscript` Added support for serverkeys
 
 
 ## 0.1.2A
