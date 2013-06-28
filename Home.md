@@ -21,6 +21,8 @@ Welcome to the CallAdmin Wiki!
     * Download and Install the Client
 * [**TS3 Module**](https://github.com/Impact123/CallAdmin/wiki/Ts3module-Installation)  
     * Download and Install the TS3 module
+* [**Mysql Module**](https://github.com/Impact123/CallAdmin/wiki/Mysqlmodule-Installation)  
+    * Download and Install the Mysql module
 * [**Steam Module**](https://github.com/Impact123/CallAdmin/wiki/Steammodule-Installation) 
     * Download and Install the Steam module
 * [**Verifying**](https://github.com/Impact123/CallAdmin/wiki/Verify-Installation)  
