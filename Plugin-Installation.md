@@ -1,4 +1,3 @@
-# Plugin-Installation
 The main plugin is the brain of calladmin.  
 The plugin provides all the features the modules are using and thus is needed for all of them.  
 
