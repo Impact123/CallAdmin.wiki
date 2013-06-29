@@ -1,4 +1,3 @@
-# Ts3module-Installation
 The Ts3module allows you to forward calls to your teamspeak3 server.  
 
 
