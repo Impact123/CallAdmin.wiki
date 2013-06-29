@@ -1,4 +1,3 @@
-# Changelog
 On this page you can see what has (or will be) changed between versions.  
 
 ## Development version
