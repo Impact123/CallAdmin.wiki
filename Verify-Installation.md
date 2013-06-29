@@ -1,4 +1,3 @@
-# Verify Installation
 After you have installed all parts you need, it's a good time to check if they all were installed correctly.  
 If somethink isn't working right, please take a look at [the troubleshooting article](https://github.com/Impact123/CallAdmin/wiki/Troubleshooting).  
 If your problem couldn't be solved please drop us a note in the tracker or tell us about your problem [here](https://forums.alliedmods.net/showthread.php?t=213670).  
