@@ -1,4 +1,3 @@
-# Mysqlmodule-installation
 The Mysql allows you to forward calls to the Windows client and interacts with the webscript.  
 
 
