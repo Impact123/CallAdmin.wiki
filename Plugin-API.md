@@ -1,5 +1,3 @@
-# Plugin API
-
 The plugin is build very modular, it has multiple forwards and natives you can use to interact with it.  
 The idea behind this was to have an better overview of the existing code, thus making changes easier.  
 Of course these features can be used by any other plugin, here are some examples, tips and important informations.  
