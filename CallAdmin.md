@@ -1,4 +1,3 @@
-# CallAdmin  
 Welcome to the CallAdmin Wiki!
 
 ## General  
