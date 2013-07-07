@@ -3,7 +3,7 @@ The plugin provides all the features the modules are using and thus is needed fo
 
 
 ## Installation
-1. Download the full package with the compiled plugin [here](http://vs.gugyclan.eu:8000/job/CallAdmin/) (grab the gameserverpackage).
+1. Download the plugin [here](http://forums.alliedmods.net/attachment.php?attachmentid=122306).
 2. Upload all files to your gameserver
 3. Get the optional [Plugin updater](http://forums.alliedmods.net/showthread.php?t=169095), we highly recommend you to use it  
 4. Restart your server or change the map to create configs  
