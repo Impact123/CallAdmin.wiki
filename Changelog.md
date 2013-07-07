@@ -6,7 +6,7 @@ We develop on so called `feature branches` and merge them into master on release
 If you want to see what has changed since the last release you can go [here](https://github.com/Impact123/CallAdmin/branches) and click `compare` on the `development` or another branch.  
 
 
-## 0.1.3A (Not yet released)
+## 0.1.3A
 * `Plugin` Added command sm_calladmin as a alternative to sm_call
 * `Plugin` Deprecated phrases NoTrackers and AdminsAvailable 
 * `Plugin` Splitted mysql functionality into mysql-module
