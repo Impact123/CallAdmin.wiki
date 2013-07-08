@@ -25,7 +25,7 @@ Before you can install the Steammodule you have to prepare some things.
 ## Requirements
 * The base calladmin plugin
 * The [Socket extension](http://forums.alliedmods.net/showthread.php?t=67640)
-* The [MessageBot extention](https://forums.alliedmods.net/attachment.php?attachmentid=118984)
+* The [MessageBot extention](http://forums.alliedmods.net/attachment.php?attachmentid=122308)
 
 ## Notes
 If your admins are in the group, you don't have to add their steamids to the list, it would be redundant.  
