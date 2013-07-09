@@ -7,6 +7,10 @@ Before you can install the Ts3moduke you have to prepare some things.
 * Be sure that your webserver is whitelisted, [this document](http://media.teamspeak.com/ts3_literature/TeamSpeak%203%20Server%20Query%20Manual.pdf) describes the process on page #6
 
 ### Find admin uids
+
+**We added a new script to easy this procedure**  
+Simply call `http://yourcalladmininstance.com/ts3/userlist.php?key=SomeOfYourKeys`, see [Serverkeys](https://github.com/Impact123/CallAdmin/wiki/Serverkeys) for information about keys.   
+
 You need to know the uids of your admins, in order to write them into the config file.  
 First you need to connect to your ts3server, the following pictures show the further process.  
 If you know a better way, please let us know ;)    
