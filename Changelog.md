@@ -31,6 +31,8 @@ If you want to see what has changed since the last release you can go [here](htt
 * `Plugin-Mysql` Added support for serverkeys
 * `Webscript` Added support for serverkeys
 
+[Compare changes from 0.1.2A to 0.1.3](https://github.com/Impact123/CallAdmin/compare/0.1.2A...0.1.3)
+
 
 ## 0.1.2A
 * `Plugin` Fixing bug that no clients are available  
