@@ -5,8 +5,15 @@ We don't push often to master, thus you may think we don't enhance further.
 We develop on so called `feature branches` and merge them into master on release.    
 If you want to see what has changed since the last release you can go [here](https://github.com/Impact123/CallAdmin/branches) and click `compare` on the `development` or another branch.  
 
+## 0.1.4 (Yet to be released)
+* `Plugin-Ts3` Changed logerror to calladmins own logmessage function
+* `Plugin-Ts3` Fixed that trackercount was incremented instead of set
+* `Plugin-Steam` Changed logerror to calladmins own logmessage function
+* `Webscript-Ts3` Fixed wrong order of steamid/name
+* `Webscript-Ts3` Updated deprecated keycheck to new serverkey based one
 
-## 0.1.3A
+
+## 0.1.3
 * `Plugin` Added command sm_calladmin as a alternative to sm_call
 * `Plugin` Deprecated phrases NoTrackers and AdminsAvailable 
 * `Plugin` Splitted mysql functionality into mysql-module
