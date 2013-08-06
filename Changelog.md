@@ -12,6 +12,7 @@ If you want to see what has changed since the last release you can go [here](htt
 * `Webscript-Ts3` Fixed wrong order of steamid/name
 * `Webscript-Ts3` Updated deprecated keycheck to new serverkey based one
 * `Plugin-Mysql` Fixed automatic database upgrading errors on a fresh install
+* `Plugin-Steam` Added connect link inside steam message
 
 
 ## 0.1.3
