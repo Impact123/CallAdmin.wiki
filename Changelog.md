@@ -8,6 +8,7 @@ If you want to see what has changed since the last release you can go [here](htt
 ## 0.1.4 (Yet to be released)
 * `Plugin-Ts3` Changed logerror to calladmins own logmessage function
 * `Plugin-Ts3` Fixed that trackercount was incremented instead of set
+* `Plugin-Ts3` Fixed an error where informations in the message were cut or missing due to to small buffers
 * `Plugin-Steam` Changed logerror to calladmins own logmessage function
 * `Webscript-Ts3` Fixed wrong order of steamid/name
 * `Webscript-Ts3` Updated deprecated keycheck to new serverkey based one
