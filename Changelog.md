@@ -6,14 +6,17 @@ We develop on so called `feature branches` and merge them into master on release
 If you want to see what has changed since the last release you can go [here](https://github.com/Impact123/CallAdmin/branches) and click `compare` on the `development` or another branch.  
 
 ## 0.1.4 (Yet to be released)
+* `Plugin` Updated translation
 * `Plugin-Ts3` Changed logerror to calladmins own logmessage function
 * `Plugin-Ts3` Fixed that trackercount was incremented instead of set
-* `Plugin-Ts3` Fixed an error where informations in the message were cut or missing due to to small buffers
+* `Plugin-Ts3` Fixed an error where informations in the message were cut or missing due to too small buffers
+* `Plugin-Steam` Fixed an error where groups could not be used due to too small buffers
 * `Plugin-Steam` Changed logerror to calladmins own logmessage function
 * `Webscript-Ts3` Fixed wrong order of steamid/name
 * `Webscript-Ts3` Updated deprecated keycheck to new serverkey based one
 * `Plugin-Mysql` Fixed automatic database upgrading errors on a fresh install
 * `Plugin-Steam` Added connect link inside steam message
+* `Plugin-Steam` Made group config file header instruction more specific
 
 
 ## 0.1.3
