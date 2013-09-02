@@ -7,6 +7,9 @@ If you want to see what has changed since the last release you can go [here](htt
 
 ## 0.1.4 (Yet to be released)
 * `Plugin` Updated translation
+* `Plugin` Added missing race-condition check to chatlistener (own reason)
+* `Plugin` Added say2 command to chatlistener
+* `Plugin` Added forward OnLogMessage
 * `Plugin-Ts3` Changed logerror to calladmins own logmessage function
 * `Plugin-Ts3` Fixed that trackercount was incremented instead of set
 * `Plugin-Ts3` Fixed an error where informations in the message were cut or missing due to too small buffers
