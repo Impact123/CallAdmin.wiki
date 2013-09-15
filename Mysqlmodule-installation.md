@@ -3,10 +3,11 @@ The Mysql allows you to forward calls to the Windows client and interacts with t
 
 ## Installation
 1. Put `calladmin_mysql.smx` in your `../addons/sourcemod/plugins` directory  
-2. Load the plugin or change the map, the plugin will create an file named `plugin.calladmin_mysql.cfg` in your `../cfg/sourcemod` folder  
-3. Edit the config to your purposes  
-4. Setup the [Webscript-Installation](https://github.com/Impact123/CallAdmin/wiki/Webscript-Installation)  
-5. You're done
+2. Open `../addons/sourcemod/configs/databases.cfg` and add a new entry with the key CallAdmin
+3. Load the plugin or change the map, the plugin will create an file named `plugin.calladmin_mysql.cfg` in your `../cfg/sourcemod` folder  
+4. Edit the config to your purposes  
+5. Setup the [Webscript-Installation](https://github.com/Impact123/CallAdmin/wiki/Webscript-Installation)  
+6. You're done
 
 ## Requirements
 * The base calladmin plugin
