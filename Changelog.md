@@ -20,6 +20,7 @@ If you want to see what has changed since the last release you can go [here](htt
 * `Plugin-Mysql` Fixed automatic database upgrading errors on a fresh install
 * `Plugin-Steam` Added connect link inside steam message
 * `Plugin-Steam` Made group config file header instruction more specific
+* `Webscript-Rss` Added RSS webscript
 
 
 ## 0.1.3
