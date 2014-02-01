@@ -38,4 +38,11 @@ Be sure to add the IP of your webserver to the whitelist of your TS3 server.
 
 
 
+
+## Steam module
+### What should i do when my server is crashing while sending a message?
+Try to change the send method in your config to 0.
+
+
+
 ## Client
