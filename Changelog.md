@@ -5,7 +5,7 @@ We don't push often to master, thus you may think we don't enhance further.
 We develop on so called `feature branches` and merge them into master on release.    
 If you want to see what has changed since the last release you can go [here](https://github.com/Impact123/CallAdmin/branches) and click `compare` on the `development` or another branch.  
 
-## 0.1.4 (Yet to be released)
+## 0.1.4
 * `Plugin` Updated translation
 * `Plugin` Added missing race-condition check to chatlistener (own reason)
 * `Plugin` Added say2 command to chatlistener
