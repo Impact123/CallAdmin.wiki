@@ -1,4 +1,4 @@
-The Steammodule allows you to forward calls to your admins via steam messgaes. 
+The Steammodule allows you to forward calls to your admins via steam messages. 
 
 
 ## Preparation
