@@ -22,6 +22,8 @@ If you want to see what has changed since the last release you can go [here](htt
 * `Plugin-Steam` Made group config file header instruction more specific
 * `Webscript-Rss` Added RSS webscript
 
+[Compare changes from 0.1.3 to 0.1.4](https://github.com/Impact123/CallAdmin/compare/0.1.3...0.1.4)
+
 
 ## 0.1.3
 * `Plugin` Added command sm_calladmin as a alternative to sm_call
