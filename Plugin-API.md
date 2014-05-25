@@ -7,7 +7,7 @@ Please note that some of the functions presented here might not have been releas
 Sometimes you want to have calladmin as a optional dependency, therefore the plugin registers a library you can check for.  
 Here is an example.  
 
-````
+```sourcepawn
 #include <sourcemod>
 
 // This is important
@@ -22,12 +22,12 @@ Here is an example.
 
 public OnPluginStart()
 {
-	if(CALLADMIN_AVAILABLE())
+	if (CALLADMIN_AVAILABLE())
 	{
 		// Do something if the library exists
 	}
 }
-````
+```
 
 If you want to know more about optional dependencies we suggest you take a read [here](http://wiki.alliedmods.net/Optional_Requirements_%28SourceMod_Scripting%29).  
 
@@ -37,10 +37,10 @@ Because the plugin is very api-centric we might add or remove some natives from 
 If your module wants to use a native added in v0.2.0 and the api-version is below that, your plugin will throw errors.  
 Thus we suggest you check if a native exists prior using them, here is a example.  
 
-````
+```sourcepawn
 public OnPluginStart()
 {
-	if(NativeExists("CallAdmin_GetHostIP"))
+	if (NativeExists("CallAdmin_GetHostIP"))
 	{
 		// Grad the hostip from calladmin
 	}
@@ -51,24 +51,24 @@ stock NativeExists(const String:name[])
 {
 	return (GetFeatureStatus(FeatureType_Native, name) == FeatureStatus_Available);
 }
-````
+```
 
 
 ## Blocking reports
 Lets pretend you want to only allow players with a specific flag or override to report another player.  
 
-````
+```sourcepawn
 public Action:CallAdmin_OnReportPre(client, target, const String:reason[])
 {
 	// Nope
-	if(!CheckCommandAccess(target, "my_immunity_override", ADMFLAG_GENERIC, false))
+	if (!CheckCommandAccess(target, "my_immunity_override", ADMFLAG_GENERIC, false))
 	{
 		return Plugin_Handled;
 	}
 	
 	return Plugin_Continue;
 }
-````
+```
 You don't have to verify if a client is valid, though it can't hurt.  
 Just be sure that you check if the caller is `REPORTER_CONSOLE`, see the existing modules to learn how.   
 
@@ -76,12 +76,12 @@ Just be sure that you check if the caller is `REPORTER_CONSOLE`, see the existin
 ## Catching reports
 Lets pretend you want to send an email when a report was sent.  
 
-````
+```sourcepawn
 public CallAdmin_OnReportPost(client, target, const String:reason[])
 {
 	// Send this data to an email address
 }
-````
+```
 You don't have to verify if a client is valid, though it can't hurt.  
 Just be sure that you check if the caller is `REPORTER_CONSOLE`, see the existing modules to learn how.  
 
@@ -89,31 +89,31 @@ Just be sure that you check if the caller is `REPORTER_CONSOLE`, see the existin
 ## Catching client selection
 Lets pretend you want to add immunity for admins, so they can't be selected within the client selection menu.  
 
-````
+```sourcepawn
 public Action:CallAdmin_OnDrawTarget(client, target)
 {
 	// Nope
-	if(CheckCommandAccess(target, "my_immunity_override", ADMFLAG_GENERIC, false))
+	if (CheckCommandAccess(target, "my_immunity_override", ADMFLAG_GENERIC, false))
 	{
 		return Plugin_Handled;
 	}
 	
 	return Plugin_Continue;
 }
-````
+```
 
 ## Initiating a report call
 Since v0.1.3 you can initiate own report calls which will be forwarded to all modules.  
 Because none of the modules use this functionality yet, we show you an example.  
 
-````
+```sourcepawn
 SomeCoolFunction(client, target, const String:reason[])
 {
 	new bool:success;
 	
 	// It's important that we set the client to REPORTER_CONSOLE if it's not a real client
 	// You should go ahead and enhance this check, for the sake of this example it's okay
-	if(!client)
+	if (!client)
 	{
 		client = REPORTER_CONSOLE;
 	}
@@ -124,8 +124,7 @@ SomeCoolFunction(client, target, const String:reason[])
 	
 	// Use the result further
 }
-
-````
+```
 
 
 ## Further reading
