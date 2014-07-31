@@ -20,10 +20,10 @@ If you want to see what has changed since the last release you can go [here](htt
 * `Plugin` Updated translation
 * `Plugin` Added missing race-condition check to chatlistener (own reason)
 * `Plugin` Added say2 command to chatlistener
-* `Plugin` Added forward OnLogMessage
+* `Plugin` Added forward `CallAdmin_OnLogMessage`
 * `Plugin-Ts3` Changed logerror to calladmins own logmessage function
 * `Plugin-Ts3` Fixed that trackercount was incremented instead of set
-* `Plugin-Ts3` Fixed an error where informations in the message were cut or missing due to too small buffers
+* `Plugin-Ts3` Fixed an error where information in the message were cut or missing due to too small buffers
 * `Plugin-Steam` Fixed an error where groups could not be used due to too small buffers
 * `Plugin-Steam` Changed logerror to calladmins own logmessage function
 * `Webscript-Ts3` Fixed wrong order of steamid/name
@@ -37,26 +37,26 @@ If you want to see what has changed since the last release you can go [here](htt
 
 
 ## 0.1.3
-* `Plugin` Added command sm_calladmin as a alternative to sm_call
+* `Plugin` Added command `sm_calladmin` as an alternative to `sm_call`
 * `Plugin` Deprecated phrases NoTrackers and AdminsAvailable 
 * `Plugin` Splitted mysql functionality into mysql-module
 * `Plugin-Mysql` Added module mysql
-* `Plugin` Added convar sm_calladmin_reporttime
-* `Plugin` Implemented persistant storage of antispam timestamps via clientprefs
-* `Plugin` Implemented support for an unlimited amount of reasons via a configfile
+* `Plugin` Added convar `sm_calladmin_reporttime`
+* `Plugin` Implemented persistent storage of antispam timestamps via clientprefs
+* `Plugin` Implemented support for an unlimited amount of reasons via a config file
 * `Plugin` Removed convar `sm_calladmin_reasons`
 * `Plugin` Increased reason size from 48 to 128`
 * `Plugin-Steam` Fixed that windows line endings weren't being removed
 * `Plugin-Steam` Added support for end of line comments
 * `Plugin-Ts3` Added support for TrackerCount
 * `Plugin-Usermanager` Added usermanager module
-* `Plugin-Api` Added native ReportClient
-* `Plugin-Api` Added forward OnServerDataChanged
+* `Plugin-Api` Added native `ReportClient`
+* `Plugin-Api` Added forward `OnServerDataChanged`
 * `Plugin-Api` Added support for non client reports
-* `Plugin-Api` Added pseudo forward OnRequestTrackersCountRefresh
-* `Plugin-Api` Added forward OnReportPre to block calls
-* `Plugin-Api` Added native LogMessage
-* `Plugin-Mysql` Added new table `*_Settings` to store versionnumbers etc
+* `Plugin-Api` Added pseudo forward `OnRequestTrackersCountRefresh`
+* `Plugin-Api` Added forward `CallAdmin_OnReportPre` to block calls
+* `Plugin-Api` Added native `CallAdmin_LogMessage`
+* `Plugin-Mysql` Added new table `*_Settings` to store version numbers etc
 * `Plugin-Mysql` Added support for automatic database upgrades
 * `Plugin-Mysql` Added support for serverkeys
 * `Webscript` Added support for serverkeys
