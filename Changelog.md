@@ -5,6 +5,17 @@ We don't push often to master, thus you may think we don't enhance further.
 We develop on so called `feature branches` and merge them into master on release.    
 If you want to see what has changed since the last release you can go [here](https://github.com/Impact123/CallAdmin/branches) and click `compare` on the `development` or another branch.  
 
+## 0.1.5 (Not yet released)
+* `Plugin-Steam` Set default method to the web api method
+* `Plugin-Api` Added native `Calladmin_GetReportID`
+* `Plugin-Api` Added forward `Calladmin_OnReportHandled`
+* `Plugin-Mysql` Fixed max convar bounds of `sm_calladmin_entrypruning_ohphaned` convar
+* `Plugin-Usermanager` Added state invalidation when a client leaves the server
+
+
+[Compare changes from 0.1.4 to development](https://github.com/Impact123/CallAdmin/compare/0.1.4...development)
+
+
 ## 0.1.4
 * `Plugin` Updated translation
 * `Plugin` Added missing race-condition check to chatlistener (own reason)
