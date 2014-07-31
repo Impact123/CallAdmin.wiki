@@ -6,6 +6,8 @@ We develop on so called `feature branches` and merge them into master on release
 If you want to see what has changed since the last release you can go [here](https://github.com/Impact123/CallAdmin/branches) and click `compare` on the `development` or another branch.  
 
 ## 0.1.5 (Not yet released)
+* `Plugin` Added basic support for report handling
+* `Plugin-Steam` Added basic support for report handling
 * `Plugin-Steam` Set default method to the web api method
 * `Plugin-Api` Added native `Calladmin_GetReportID`
 * `Plugin-Api` Added forward `Calladmin_OnReportHandled`
