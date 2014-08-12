@@ -7,12 +7,18 @@ If you want to see what has changed since the last release you can go [here](htt
 
 ## 0.1.5 (Not yet released)
 * `Plugin` Added basic support for report handling
+* `Plugin` Added french phrases
 * `Plugin-Steam` Added basic support for report handling
 * `Plugin-Steam` Set default method to the web api method
 * `Plugin-Api` Added native `Calladmin_GetReportID`
 * `Plugin-Api` Added forward `Calladmin_OnReportHandled`
 * `Plugin-Mysql` Fixed max convar bounds of `sm_calladmin_entrypruning_ohphaned` convar
 * `Plugin-Usermanager` Added state invalidation when a client leaves the server
+* `Webscript-Notice` Added detailed information to error outputs
+* `Webscript-Rss` Added detailed information to error outputs
+* `Webscript-Takeover` Added detailed information to error outputs
+* `Webscript-Trackers` Added detailed information to error outputs
+
 
 
 [Compare changes from 0.1.4 to development](https://github.com/Impact123/CallAdmin/compare/0.1.4...development)
