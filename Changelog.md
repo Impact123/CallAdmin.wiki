@@ -18,6 +18,7 @@ If you want to see what has changed since the last release you can go [here](htt
 * `Webscript-Rss` Added detailed information to error outputs
 * `Webscript-Takeover` Added detailed information to error outputs
 * `Webscript-Trackers` Added detailed information to error outputs
+* `Webscript-Ts3` Fixed a bug where it's possible that, for example in onlinecount.php, admins are counted multiple times
 
 
 
