@@ -12,7 +12,8 @@ If you want to see what has changed since the last release you can go [here](htt
 * `Plugin-Steam` Set default method to the web api method
 * `Plugin-Api` Added native `Calladmin_GetReportID`
 * `Plugin-Api` Added forward `Calladmin_OnReportHandled`
-* `Plugin-Mysql` Fixed max convar bounds of `sm_calladmin_entrypruning_ohphaned` convar
+* `Plugin-Mysql` Removed max convar bounds of `sm_calladmin_entrypruning_ohphaned` convar
+* `Plugin-Mysql` Fixed name of version convar
 * `Plugin-Usermanager` Added state invalidation when a client leaves the server
 * `Webscripts` Added detailed information to error outputs
 * `Webscript-Ts3` Fixed a bug where it's possible that, for example in onlinecount.php, admins are counted multiple times
