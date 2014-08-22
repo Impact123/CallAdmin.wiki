@@ -10,12 +10,16 @@ If you want to see what has changed since the last release you can go [here](htt
 * `Plugin` Added french phrases
 * `Plugin-Steam` Added basic support for report handling
 * `Plugin-Steam` Set default method to the web api method
+* `Plugin-Steam` Added support for new SteamID type
+* `Plugin-Steam` Added function to convert from new SteamID type to old
 * `Plugin-Api` Added native `Calladmin_GetReportID`
 * `Plugin-Api` Added forward `Calladmin_OnReportHandled`
 * `Plugin-Mysql` Removed max convar bounds of `sm_calladmin_entrypruning_ohphaned` convar
 * `Plugin-Mysql` Fixed name of version convar
 * `Plugin-Usermanager` Added state invalidation when a client leaves the server
 * `Webscripts` Added detailed information to error outputs
+* `Webscripts` Added Support for new SteamID type
+* `Webscripts` Added function to convert new SteamID type to old
 * `Webscript-Ts3` Fixed a bug where it's possible that, for example in onlinecount.php, admins are counted multiple times
 
 
