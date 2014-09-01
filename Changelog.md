@@ -19,7 +19,6 @@ If you want to see what has changed since the last release you can go [here](htt
 * `Plugin-Usermanager` Added state invalidation when a client leaves the server
 * `Webscripts` Added detailed information to error outputs
 * `Webscripts` Added Support for new SteamID type
-* `Webscripts` Added function to convert new SteamID type to old
 * `Webscript-Ts3` Fixed a bug where it's possible that, for example in onlinecount.php, admins are counted multiple times
 
 
