@@ -9,6 +9,21 @@ The Mysql allows you to forward calls to the Windows client and interacts with t
 5. Setup the [Webscript-Installation](https://github.com/Impact123/CallAdmin/wiki/Webscript-Installation)  
 6. You're done
 
+
 ## Requirements
 * The base calladmin plugin
 * The calladmin webscript
+
+
+## Additional information
+Here's an example of how the entry in the ```databases.cfg``` should look like
+```sourcepawn
+"CallAdmin"
+{
+    "driver"            "default"
+    "host"              "yourhost.com"
+    "database"          "CallAdmin"
+    "user"              "CallAdmin"
+    "pass"              ""
+}
+```
