@@ -8,5 +8,6 @@ If your problem couldn't be solved please drop us a note in the tracker or tell 
 
 ## Webscript
 1. Open up http://yourwebserver.com/notice.php?key=yourkey&from=0 and check that there are no errors (no white page either).  
+2. Use your browsers show source tool if you can't read all text, a common shortcut is CTRL/STRG + U.
 
 ## Client
