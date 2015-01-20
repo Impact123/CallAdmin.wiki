@@ -1,10 +1,10 @@
 The plugin is build very modular, it has multiple forwards and natives you can use to interact with it.  
-The idea behind this was to have an better overview of the existing code, thus making changes easier.  
-Of course these features can be used by any other plugin, here are some examples, tips and important informations.  
+The idea behind this was to have a better overview of the existing code, thus making changes easier.  
+Of course these features can be used by any other plugin, here are some examples, tips and important information.  
 Please note that some of the functions presented here might not have been released to public yet.  
 
 ## Require as optional
-Sometimes you want to have calladmin as a optional dependency, therefore the plugin registers a library you can check for.  
+Sometimes you want to have calladmin as an optional dependency, therefore the plugin registers a library you can check for.  
 Here is an example.  
 
 ```sourcepawn
@@ -29,20 +29,20 @@ public OnPluginStart()
 }
 ```
 
-If you want to know more about optional dependencies we suggest you take a read [here](http://wiki.alliedmods.net/Optional_Requirements_%28SourceMod_Scripting%29).  
+If you want to know more about optional dependencies, we suggest you take a read [here](http://wiki.alliedmods.net/Optional_Requirements_%28SourceMod_Scripting%29).  
 
 
 ## Backward compatibility
 Because the plugin is very api-centric we might add or remove some natives from version to version.  
 If your module wants to use a native added in v0.2.0 and the api-version is below that, your plugin will throw errors.  
-Thus we suggest you check if a native exists prior using them, here is a example.  
+We suggest that you check if a native exists before you try to use it, here is an example.  
 
 ```sourcepawn
 public OnPluginStart()
 {
 	if (NativeExists("CallAdmin_GetHostIP"))
 	{
-		// Grad the hostip from calladmin
+		// Grab the hostip from calladmin
 	}
 }
 
@@ -60,8 +60,8 @@ Lets pretend you want to only allow players with a specific flag or override to 
 ```sourcepawn
 public Action:CallAdmin_OnReportPre(client, target, const String:reason[])
 {
-	// Nope
-	if (!CheckCommandAccess(target, "my_immunity_override", ADMFLAG_GENERIC, false))
+	// Client doesn't have the permission we want
+	if (!CheckCommandAccess(client, "my_immunity_override", ADMFLAG_GENERIC, false))
 	{
 		return Plugin_Handled;
 	}
@@ -92,7 +92,7 @@ Lets pretend you want to add immunity for admins, so they can't be selected with
 ```sourcepawn
 public Action:CallAdmin_OnDrawTarget(client, target)
 {
-	// Nope
+	// Target has permissions
 	if (CheckCommandAccess(target, "my_immunity_override", ADMFLAG_GENERIC, false))
 	{
 		return Plugin_Handled;
@@ -122,7 +122,7 @@ SomeCoolFunction(client, target, const String:reason[])
 	// Do the actual call and retrieve the result
 	success = CallAdmin_ReportClient(client, target, reason)
 	
-	// Use the result further
+	// Further use the result
 }
 ```
 
@@ -130,8 +130,8 @@ SomeCoolFunction(client, target, const String:reason[])
 ## Further reading
 You can take a look at our `calladmin_test.sp` file to see some more examples (it doesn't cover all functions though).  
 The best you can do is taking a look at our existing modules and see how we use the api, you should also take a look at the includefile.  
-If you have questions, suggestions or critique you are invited to contact us!.
+If you have questions, suggestions or critique you are invited to ask us!.
 
 
 ## Online documentation
-You can find the Doxygen API documentation of this file [here](http://plugins.gugyclan.eu/calladmin/dox/calladmin_8inc.html)  
+You can find the Doxygen API documentation of the main include file [here](http://plugins.gugyclan.eu/calladmin/dox/calladmin_8inc.html)  
