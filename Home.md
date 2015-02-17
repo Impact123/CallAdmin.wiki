@@ -35,3 +35,5 @@ Welcome to the CallAdmin Wiki!
     * Extend the plugin, write a module or use the API
 * [**Usermanager API**](https://github.com/Impact123/CallAdmin/wiki/Usermanager-API)  
     * A simple wrapper to blacklist players or make them immune to calls
+* [**Compiling CallAdmin**](https://github.com/Impact123/CallAdmin/wiki/Compiling)  
+    * A brief overview on where to get dependencies and how to compile CallAdmin
