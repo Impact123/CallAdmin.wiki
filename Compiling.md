@@ -20,10 +20,3 @@ The steam module has the following additional dependencies.
 
 ### Socket
 [Socket](https://forums.alliedmods.net/showthread.php?t=67640) is used to grab members from steam groups.
-
-## Calladmin Mysql-Module
-The steam module needs the following dependencies.  
-
-* [AutoExecConfig](https://github.com/Impact123/AutoExecConfig)
-* [MessageBot](https://github.com/popoklopsi/MessageBot)
-* [Socket](https://forums.alliedmods.net/showthread.php?t=67640)
