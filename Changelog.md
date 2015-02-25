@@ -10,6 +10,7 @@ If you want to see what has changed since the last release you can go [here](htt
 * `Plugin` Added french phrases
 * `Plugin-Steam` Added basic support for report handling
 * `Plugin-Steam` Set default method to the web api method
+* `Plugin-Steam` Added string representation of result code and send method to failed message log
 * `Plugin-Steam` Added support for new SteamID type
 * `Plugin-Api` Added native `Calladmin_GetReportID`
 * `Plugin-Api` Added forward `Calladmin_OnReportHandled`
