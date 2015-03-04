@@ -16,6 +16,7 @@ If you want to see what has changed since the last release you can go [here](htt
 * `Plugin-Api` Added forward `Calladmin_OnReportHandled`
 * `Plugin-Mysql` Removed max convar bounds of `sm_calladmin_entrypruning_ohphaned` convar
 * `Plugin-Mysql` Fixed name of version convar
+* `Plugin-Mysql` Fixed a late loading bug with sm_calladmin_table_name 
 * `Plugin-Usermanager` Added state invalidation when a client leaves the server
 * `Webscripts` Added detailed information to error outputs
 * `Webscripts` Added Support for new SteamID type
