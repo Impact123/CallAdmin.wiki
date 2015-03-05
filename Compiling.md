@@ -1,10 +1,10 @@
-CallAdmin uses code from a few projects for its functionality, this is called a dependency.  
+CallAdmin uses code from a few projects for its functionality, those are called dependencies.  
 If you want to compile CallAdmin, you need to have those dependencies in your include folder.  
 Please read [this](https://wiki.alliedmods.net/Compiling_SourceMod_Plugins) page before you continue.  
-Calladmin needs to be compiled with at least sourcemod 1.7.
+Calladmin needs to be compiled with at least Sourcemod 1.7.
 
 ## All plugins
-These dependencies are needed for all plugins and/or modules  
+These dependencies are required for all plugins and/or modules  
 
 ### AutoExecConfig
 [AutoExecConfig](https://github.com/Impact123/AutoExecConfig) is used to generate and update plugin config files.
