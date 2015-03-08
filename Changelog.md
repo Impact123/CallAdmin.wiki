@@ -6,6 +6,7 @@ We develop on so called `feature branches` and merge them into master on release
 If you want to see what has changed since the last release you can go [here](https://github.com/Impact123/CallAdmin/branches) and click `compare` on the `development` or another branch.  
 
 ## 0.1.5 (Not yet released)
+* `Whole system` Ported all plugins and include files to transitional syntax introduced with sourcemod 1.7
 * `Plugin` Added basic support for report handling
 * `Plugin` Added french phrases
 * `Plugin-Steam` Added basic support for report handling
