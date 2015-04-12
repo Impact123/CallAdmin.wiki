@@ -8,16 +8,20 @@ If you want to see what has changed since the last release you can go [here](htt
 ## 0.1.5 (Not yet released)
 * `Whole system` Ported all plugins and include files to transitional syntax introduced with sourcemod 1.7
 * `Plugin` Added basic support for report handling
+* `Plugin` Added `sm_calladmin_reload_reasons` command to reload reasons file
 * `Plugin` Added french phrases
+* `Plugin` Added `sm_calladmin_steam_reload` command to reload steamid and group file
 * `Plugin-Steam` Added basic support for report handling
 * `Plugin-Steam` Set default method to the web api method
 * `Plugin-Steam` Added string representation of result code and send method to failed message log
 * `Plugin-Steam` Added support for new SteamID type
 * `Plugin-Api` Added native `Calladmin_GetReportID`
 * `Plugin-Api` Added forward `Calladmin_OnReportHandled`
+* `Plugin-Mysql` Add protected flag to sensitive cvars
 * `Plugin-Mysql` Removed max convar bounds of `sm_calladmin_entrypruning_ohphaned` convar
 * `Plugin-Mysql` Fixed name of version convar
-* `Plugin-Mysql` Fixed a late loading bug with sm_calladmin_table_name 
+* `Plugin-Mysql` Fixed a late loading bug with sm_calladmin_table_name
+* `Plugin-Ts3` Add protected flag to sensitive cvars
 * `Plugin-Usermanager` Added state invalidation when a client leaves the server
 * `Webscripts` Added detailed information to error outputs
 * `Webscripts` Added Support for new SteamID type
