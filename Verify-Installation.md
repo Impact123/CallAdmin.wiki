@@ -4,7 +4,8 @@ If your problem couldn't be solved please drop us a note in the tracker or tell 
 
 ## Plugin
 1. Check the latest error_* and calladmin.log file in `sourcemod/logs/` and see if there are errors produced by calladmin or one of its modules.  
-2. Check that an menu pops up if you type !call or /call into the chat.  
+2. Check that an menu pops up if you type !call or /call into the chat. 
+3. Install the test plugin and call `calladmin_test` from within the game to report yourself with a random reason. (version 0.1.5+ / development)
 
 ## Webscript
 1. Open up http://yourwebserver.com/notice.php?key=yourkey&from=0 and check that there are no errors (no white page either).  
