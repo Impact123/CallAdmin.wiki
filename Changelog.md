@@ -23,6 +23,8 @@ If you want to see what has changed since the last release you can go [here](htt
 * `Plugin-Mysql` Fixed a late loading bug with sm_calladmin_table_name
 * `Plugin-Ts3` Add protected flag to sensitive cvars
 * `Plugin-Usermanager` Added state invalidation when a client leaves the server
+* `Plugin-Test` Added report with a random reason
+* `Plugin-Test` Added client verification check
 * `Webscripts` Added detailed information to error outputs
 * `Webscripts` Added Support for new SteamID type
 * `Webscript-Ts3` Fixed a bug where it's possible that, for example in onlinecount.php, admins are counted multiple times
