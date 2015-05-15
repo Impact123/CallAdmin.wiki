@@ -8,7 +8,7 @@ Before you can install the Ts3moduke you have to prepare some things.
 
 ### Find admin uids
 
-**We added a new script to easy this procedure**  
+**We added a new script to ease this procedure**  
 Simply call `http://yourcalladmininstance.com/ts3/userlist.php?key=SomeOfYourKeys`, see [Serverkeys](https://github.com/Impact123/CallAdmin/wiki/Serverkeys) for information about keys.   
 
 You need to know the uids of your admins, in order to write them into the config file.  
