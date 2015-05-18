@@ -15,6 +15,9 @@ If you want to see what has changed since the last release you can go [here](htt
 * `Plugin-Steam` Set default method to the web api method
 * `Plugin-Steam` Added string representation of result code and send method to failed message log
 * `Plugin-Steam` Added support for new SteamID type
+* `Plugin-Steam` Implement max recipient limit
+* `Plugin-Steam` Fixed an http error while fetching group members
+* `Plugin-Steam` Removed the http response check for a xml string
 * `Plugin-Api` Added native `Calladmin_GetReportID`
 * `Plugin-Api` Added forward `Calladmin_OnReportHandled`
 * `Plugin-Mysql` Add protected flag to sensitive cvars
@@ -22,6 +25,7 @@ If you want to see what has changed since the last release you can go [here](htt
 * `Plugin-Mysql` Fixed name of version convar
 * `Plugin-Mysql` Fixed a late loading bug with sm_calladmin_table_name
 * `Plugin-Ts3` Add protected flag to sensitive cvars
+* `Plugin-Ts3` Fixed trying to disconnect socket handle twice
 * `Plugin-Usermanager` Added state invalidation when a client leaves the server
 * `Plugin-Test` Added report with a random reason
 * `Plugin-Test` Added client verification check
