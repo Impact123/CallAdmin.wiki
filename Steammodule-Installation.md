@@ -17,8 +17,8 @@ Before you can install the Steammodule you have to prepare some things.
 2. Load the plugin or change the map, in order to let the plugin create the configs  
 3. Open up `plugin.calladmin_steam.cfg` in your `../cfg/sourcemod` folder  
 4. Edit the config to your purposes  
-5. Open up `calladmin_steam_steamidlist.cfg` in your `../sourcemod/configs` folder and add all steamids of your admins  
-6. Open up `calladmin_steam_groupidlist.cfg` in your `../sourcemod/configs` folder and add the name of your group (optional)  
+5. Open up `calladmin_steam_steamidlist.cfg` in your `../sourcemod/configs` folder and add all steamids/communityids of your admins  
+6. Open up `calladmin_steam_groupidlist.cfg` in your `../sourcemod/configs` folder and add the custom group name of your group(s) (optional)  
 7. Reload the plugin, in order to let the plugin reload the configs 
 8. You're done
 
