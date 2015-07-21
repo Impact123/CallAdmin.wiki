@@ -3,7 +3,7 @@ On this page you can see what has (or will be) changed between versions.
 ## Development version
 We don't push often to master.  
 We develop on so called `feature branches` and merge them into master on release.    
-If you want to see what has changed since the last release you can go [here](https://github.com/Impact123/CallAdmin/branches) and click `compare` on the `development` or another branch.  
+If you want to see what has changed since the last release you can go [here](https://github.com/Impact123/CallAdmin/compare/master...development) and compare branches.  
 
 ## 0.1.5 (Not yet released)
 * `Whole system` Ported all plugins and include files to transitional syntax introduced with sourcemod 1.7
