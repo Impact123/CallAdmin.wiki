@@ -1,4 +1,5 @@
-The Mysql allows you to forward calls to the Windows client and interacts with the webscript.  
+The Mysql module stores reports in tables on a mysql server. This open up many ways to use the report data from external sources like the web scripts. For example, the windows client uses the web scripts to retrieve calls.  
+
 
 
 ## Installation
