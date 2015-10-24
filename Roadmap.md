@@ -18,6 +18,7 @@ This page should list our future goals / plans for CallAdmin.
 * Use a modular testable base which can be easily extended.
 * Make server keys easier to use
 * Write database migrations
+* Implement new report methods
 
 ## Steam
 * Rewrite messagebot in php
