@@ -3,6 +3,8 @@ Welcome to the CallAdmin Wiki!
 ## General  
 * [**Configure admin access**](https://github.com/Impact123/CallAdmin/wiki/Configure-Admins)  
     * Configure who will be recognized as admin
+* [**Getting help**](https://github.com/Impact123/CallAdmin/wiki/Getting-Help)  
+    * What information we need to help you
 * [**Configure server keys**](https://github.com/Impact123/CallAdmin/wiki/Serverkeys)  
     * See how to configure serverkeys
 * [**Troubleshooting**](https://github.com/Impact123/CallAdmin/wiki/Troubleshooting)  
