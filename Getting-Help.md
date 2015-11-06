@@ -19,7 +19,7 @@ sm plugins list
 ```
 
 ## Plugin info
-This is only needed if the plugin had a <failed> state in the output of the command above
+This is only needed if the plugin had a failed state in the output of the command above
 ```
 sm plugins info <id or name of failed plugin>
 ```
