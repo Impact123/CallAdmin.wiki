@@ -25,6 +25,18 @@ sm plugins info <id or name of failed plugin>
 ```
 
 
+## List of extensions
+```
+sm exts list
+```
+
+## Extension info
+This is only needed if the extension (messagebot) had a failed state in the output of the command above
+```
+sm exts info <id of failed extension>
+```
+
+
 # Config files
 This depends on which modules you use
 
