@@ -11,5 +11,5 @@ The plugin provides all the features the modules are using and thus is needed fo
 6. Edit the config to your purposes  
 7. The plugin will create an file named `calladmin_reasons.cfg` in your `.../addons/sourcemod/configs` folder
 8. Open the reasons list and edit it to your purposes
-9. Restart your server again  
+9. Restart your server or change the map again, so the config will be applied  
 10. You are done
