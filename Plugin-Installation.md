@@ -3,12 +3,13 @@ The plugin provides all the features the modules are using and thus is needed fo
 
 
 ## Installation
-1. Download the plugin [here](http://forums.alliedmods.net/attachment.php?attachmentid=122306).
-2. Leave the directory structure as is and upload all files into the ```../addons/sourcemod``` directory on your gameserver
-3. Get the optional [Plugin updater](http://forums.alliedmods.net/showthread.php?t=169095), we highly recommend you to use it  
+1. Download the plugin [here](http://forums.alliedmods.net/attachment.php?attachmentid=122306)
+2. Leave the directory structure as it is and upload all files into the ```.../addons/sourcemod``` directory on your gameserver
+3. Get the optional [Plugin updater](http://forums.alliedmods.net/showthread.php?t=169095), we highly recommend you to use it, so your CallAdmin will always be up to date  
 4. Restart your server or change the map to create configs  
-5. The plugin will create an file named `plugin.calladmin.cfg` in your `../cfg/sourcemod` folder  
+5. The plugin will create a file named `plugin.calladmin.cfg` in your `.../cfg/sourcemod` folder  
 6. Edit the config to your purposes  
-7. The plugin will create an file named `calladmin_reasons.cfg` in your `../addons/sourcemod/configs` folder
-8. Open the reasons list and edit it to your purposes  
-9. You are done
+7. The plugin will create an file named `calladmin_reasons.cfg` in your `.../addons/sourcemod/configs` folder
+8. Open the reasons list and edit it to your purposes
+9. Restart your server again  
+10. You are done
