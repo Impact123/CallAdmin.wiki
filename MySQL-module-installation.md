@@ -14,7 +14,7 @@ The Mysql module stores reports in tables on a MySQL server. This open up many w
 
 ## Requirements
 * [The base CallAdmin plugin](https://github.com/Impact123/CallAdmin/wiki/Main-Plugin-Installation)
-* The CallAdmin webscript(https://github.com/Impact123/CallAdmin/wiki/Webscript-Installation)
+* [The CallAdmin webscript](https://github.com/Impact123/CallAdmin/wiki/Webscript-Installation)
 
 
 ## Additional information
