@@ -1,20 +1,20 @@
 Beginning from version 0.1.3 there is support for serverkeys.  
-Serverkeys can be used to associate a server key to a group of admin keys, thus making it easier to have servers pecific reports.  
-Modules which support this feature are the mysql module and the ts3 module.  
+Serverkeys can be used to associate a server key to a group of admin keys, thus making it easier to have servers specific reports.  
+Modules which support this feature are the MySQL module and the TS3 module.  
 
 ## Server
 On the server side each module has a convar for the server key, in this example we'll show the config of those.  
 Each server can have either the same key, or a different one.  
 We recommend to use the same key for each module per server.  
 
-## Mysql module
-The mysql module's key can be set as followed  
+## MySQL module
+The MySQL module's key can be set as followed  
 ```SourcePawn
 sm_calladmin_server_key "CSS_MINIGAME"
 ```    
 
-## Ts3 module
-The ts3 module's key can be set as followed  
+## TS3 module
+The TS3 module's key can be set as followed  
 ```SourcePawn
 sm_calladmin_ts3_key "CSS_MINIGAME"
 ```  
@@ -22,7 +22,7 @@ sm_calladmin_ts3_key "CSS_MINIGAME"
 
 ## Web
 
-## Mysql
+## MySQL
 The base key list looks like this  
 
 ```php
@@ -71,8 +71,8 @@ $access_keys = array
 ```
 
 
-## Ts3
-We use the same technique for the ts3 script, though it differs a little bit.  
+## TS3
+We use the same technique for the TS3 script, though it differs a little bit.  
 Here is an example for the setup we've done above.  
 
 ```php
@@ -86,7 +86,7 @@ $access_keys = array
 );
 ```
 
-In this case the given uids will only receive a message if the server had the given key.  
+In this case the given uids will only receive a message if the server has the given key.  
 
 Here is a bigger example.  
 
