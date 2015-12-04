@@ -5,7 +5,7 @@ We don't push often to master.
 We develop on so called `feature branches` and merge them into master on release.    
 If you want to see what has changed since the last release you can go [here](https://github.com/Impact123/CallAdmin/compare/master...development) and compare branches.  
 
-## 0.1.5 (Not yet released)
+## 0.1.5
 * `Whole system` Ported all plugins and include files to transitional syntax introduced with sourcemod 1.7
 * `Plugin` Added basic support for report handling
 * `Plugin` Added `sm_calladmin_reload` command to reload reasons file
