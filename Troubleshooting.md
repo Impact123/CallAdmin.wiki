@@ -1,7 +1,7 @@
 Sometimes the installlation process doesn't work out for you how it should.  
 Here are some common problems and the suggestion on how to inspect and fix them.  
 
-## Plugin
+## Main Plugin
 ### What does the message 'Couldn't find database config' in my logs mean?  
 This error happens if the plugin couldn't find a section with the key `CallAdmin` in your `databases.cfg`
 
@@ -32,17 +32,6 @@ See the section about `DB_RETRIEVE_FAILURE` above.
 
 
 
-## Ts3module
-### The webserver keeps being banned from the ts3server, what should i do?  
+## TS3 module
+### The webserver keeps being banned from the TS3 server, what should i do?  
 Be sure to add the IP of your webserver to the whitelist of your TS3 server.
-
-
-
-
-## Steam module
-### What should i do when my server is crashing while sending a message?
-Try to change the send method in your config to 0.
-
-
-
-## Client
