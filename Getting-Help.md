@@ -40,7 +40,7 @@ sm exts info <id of failed extension>
 # Config files
 This depends on which modules you use
 
-## Mysql module
+## MySQL module
 The config can be found at `cfg/sourcemod/plugin.calladmin_mysql.cfg`
 
 ## TS3 module
