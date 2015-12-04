@@ -22,11 +22,11 @@ Welcome to the CallAdmin Wiki!
     * Download and Install the webscripts for the calladmin plugin
 * [**Windows Client**](https://github.com/Impact123/CallAdmin/wiki/Client-Installation)  
     * Download and Install the Client
-* [**TS3 Module**](https://github.com/Impact123/CallAdmin/wiki/Ts3module-Installation)  
+* [**TS3 Module**](https://github.com/Impact123/CallAdmin/wiki/TS3-Module-Installation)  
     * Download and Install the TS3 module
-* [**MySQL Module**](https://github.com/Impact123/CallAdmin/wiki/MySQL-module-installation)  
+* [**MySQL Module**](https://github.com/Impact123/CallAdmin/wiki/MySQL-Module-installation)  
     * Download and Install the MySQL module
-* [**Steam Module**](https://github.com/Impact123/CallAdmin/wiki/Steam-module-Installation) 
+* [**Steam Module**](https://github.com/Impact123/CallAdmin/wiki/Steam-Module-Installation) 
     * Download and Install the Steam module
 * [**Verifying**](https://github.com/Impact123/CallAdmin/wiki/Verify-Installation)  
     * Verify your installation and see if all works as it should
