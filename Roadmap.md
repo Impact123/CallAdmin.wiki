@@ -4,7 +4,7 @@ This page should list our future goals / plans for CallAdmin.
 # Gameserver
 ## General
 * [x] Write easy stock(s) to send  http requests
-* Figure out the best format to send / receive data to / from the web server
+* [x] Figure out the best format to send / receive data to / from the web server
 
 ## Steam Module
 * Use http requests to php script instead of relying on messagebot extension
