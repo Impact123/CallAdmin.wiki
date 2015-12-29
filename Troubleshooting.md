@@ -1,4 +1,4 @@
-Sometimes the installlation process doesn't work out for you how it should.  
+Sometimes the installation process doesn't work out for you how it should.  
 Here are some common problems and the suggestion on how to inspect and fix them.  
 
 ## Main Plugin
@@ -30,8 +30,11 @@ This error happens if the webserver couldn't query the database correctly.
 See the section about `DB_RETRIEVE_FAILURE` above.
 
 
-
-
 ## TS3 module
 ### The webserver keeps being banned from the TS3 server, what should i do?  
 Be sure to add the IP of your webserver to the whitelist of your TS3 server.
+
+
+## Steam module
+### The messagebot extension fails to load with an 'The specified module could not be found' error
+See [this post](https://forums.alliedmods.net/showpost.php?p=2305320&postcount=1208).
