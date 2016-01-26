@@ -3,6 +3,8 @@ If you want to compile CallAdmin, you need to have those dependencies in your in
 Please read [this](https://wiki.alliedmods.net/Compiling_SourceMod_Plugins) page before you continue.  
 CallAdmin needs to be compiled with at least Sourcemod 1.7. We currently use [snapshots](http://www.sourcemod.net/snapshots.php) of the 1.8 branch.
 
+**The latest CallAdmin development version contains all those dependencies**
+
 ## All plugins
 These dependencies are required for all plugins and/or modules  
 
