@@ -1,6 +1,5 @@
 # Getting Help
 
-We love to help people who use our plugin, but we aren't happy about repeating ourselves over and over again.  
 You should read this page and follow the tips before you ask us for help.  
 
 
