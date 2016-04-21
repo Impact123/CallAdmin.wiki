@@ -4,9 +4,9 @@ You should read this page and follow the tips before you ask us for help.
 
 
 ## Needed information
-The information we need to help you with your problems can vary, still you should try to provide as much information as possible.  
+The information we need to help you with your problems can vary, therefore you should try to provide as much information as possible.  
 This ensures we can help you asap and hopefully fix your problem.  
-Please also read the [verifying](https://github.com/Impact123/CallAdmin/wiki/Verify-Installation) and [troubleshooting](https://github.com/Impact123/CallAdmin/wiki/Troubleshooting) articles and tell us what you tried from there and the results of it.
+Please also read the [verifying](https://github.com/Impact123/CallAdmin/wiki/Verify-Installation) and [troubleshooting](https://github.com/Impact123/CallAdmin/wiki/Troubleshooting) articles and also tell us what you tried from there and the results of it.
 
 
 # Command outputs
