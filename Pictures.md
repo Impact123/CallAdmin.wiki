@@ -1,5 +1,4 @@
-We have captured some pictures for you.  
-Unfortunately we cannot screenshot code quality here, but we hope you find the visible parts interesting.   
+We have captured some pictures for you.   
 
 ## Sourcemod inGame  
   
