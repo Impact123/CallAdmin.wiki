@@ -1,9 +1,9 @@
 On this page you can see what has (or will be) changed between versions.  
 
 ## Development version
-We don't push often to master.  
-We develop on so called `feature branches` and merge them into master on release.    
-If you want to see what has changed since the last release you can go [here](https://github.com/Impact123/CallAdmin/compare/master...development) and compare branches.  
+We don't push to master often.  
+We make [our changes in the development branch](https://github.com/Impact123/CallAdmin/commits/development) and merge it into master on release.    
+If you want to see what has changed since the last release you can simply go and [compare the master to the development branch](https://github.com/Impact123/CallAdmin/compare/master...development).  
 
 ## 0.1.6 (Unreleased)
 * `Plugin-Mysql` Decrease entry pruning timer from 600 to 60 seconds
