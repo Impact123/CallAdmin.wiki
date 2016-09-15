@@ -5,6 +5,18 @@ We don't push often to master.
 We develop on so called `feature branches` and merge them into master on release.    
 If you want to see what has changed since the last release you can go [here](https://github.com/Impact123/CallAdmin/compare/master...development) and compare branches.  
 
+## 0.1.6 (Unreleased)
+* `Plugin-Mysql` Decrease entry pruning timer from 600 to 60 seconds
+* `Whole system` Move includes to include directory and add all external dependencies
+* `Plugin` Update hostip to ip conversion logic
+* `Plugin-Steam` Add feature to list local recipient list
+* `Plugin-Steam` Fix that reasons list isn't cleared on reload
+* `Whole system` Replace PrintToClient and PrintToServer with ReplyToCommand inside command callbacks
+* `Plugin-Steam` Add missing call to clear recipients list on reload
+* `Plugin-Steam` Add info message to list recipients command when list is empty
+* `Plugin-Steam` Add info message to list recipients command when recipient is not in messagebot's list
+
+
 ## 0.1.5
 * `Whole system` Ported all plugins and include files to transitional syntax introduced with sourcemod 1.7
 * `Plugin` Added basic support for report handling
@@ -34,11 +46,7 @@ If you want to see what has changed since the last release you can go [here](htt
 * `Webscript-Ts3` Fixed a bug where it's possible that, for example in onlinecount.php, admins are counted multiple times
 * `Webscript-Ts3` Add support for muted channels
 
-
-
-
 [Compare changes from 0.1.4 to 0.1.5](https://github.com/Impact123/CallAdmin/compare/0.1.4...0.1.5)
-
 
 ## 0.1.4
 * `Plugin` Updated translation
@@ -58,7 +66,6 @@ If you want to see what has changed since the last release you can go [here](htt
 * `Webscript-Rss` Added RSS webscript
 
 [Compare changes from 0.1.3 to 0.1.4](https://github.com/Impact123/CallAdmin/compare/0.1.3...0.1.4)
-
 
 ## 0.1.3
 * `Plugin` Added command `sm_calladmin` as an alternative to `sm_call`
@@ -86,7 +93,6 @@ If you want to see what has changed since the last release you can go [here](htt
 * `Webscript` Added support for serverkeys
 
 [Compare changes from 0.1.2A to 0.1.3](https://github.com/Impact123/CallAdmin/compare/0.1.2A...0.1.3)
-
 
 ## 0.1.2A
 * `Plugin` Fixing bug that no clients are available  
