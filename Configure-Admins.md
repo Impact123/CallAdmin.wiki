@@ -5,23 +5,27 @@ You can find some examples here, for more informations have a look at [the offic
 ## Global override
 As already said, the default flag is BAN (d), you can change this globally in `configs/admin_overrides.cfg` like so.  
 
-    "Overrides"
-    {
-        "sm_calladmin_admin"        "a"
-    }
+```
+"Overrides"
+{
+	"sm_calladmin_admin"        "a"
+}
+```
 
 ## Group override
 If you need more flexibility you can override access per group in `configs/admin_groups.cfg` like so.  
 
-    "Groups"
-    {
-	    "MyCallAdminAdmins"
-	    {
-		    "flags"        "a"
- 
-		    "Overrides"
-		    {
-                        "sm_calladmin_admin"        "allow"
-		    }
-	    }
-    }
+```
+"Groups"
+{
+	"MyCallAdminAdmins"
+	{
+		"flags"        "a"
+
+		"Overrides"
+		{
+					"sm_calladmin_admin"        "allow"
+		}
+	}
+}
+```
