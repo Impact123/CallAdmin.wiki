@@ -13,6 +13,8 @@ Welcome to the CallAdmin Wiki!
     * Look at some pictures to get an impression of the system
 * [**Changelog**](https://github.com/Impact123/CallAdmin/wiki/Changelog)  
     * See what changed between versions 
+* [**Commands**](https://github.com/Impact123/CallAdmin/wiki/Commands)  
+    * See a list of commands you can use and what they do 
 
 
 ## Installations  
