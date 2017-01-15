@@ -68,4 +68,4 @@ It does a few things:
 
 
 ## Notes
-Chat triggers are configurable, !command and /command is the default and as such this is used as examples. We recommend to use the silent trigger.
+[Chat triggers are configurable](https://wiki.alliedmods.net/Commands_(SourceMod_Scripting)#Chat_Triggers), !command and /command is the default and as such this is used as examples. We recommend to use the silent trigger.
