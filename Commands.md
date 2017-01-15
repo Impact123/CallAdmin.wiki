@@ -56,7 +56,7 @@ This module is used to test the basic CallAdmin functionality.
 It hooks all of [CallAdmin's forwards](https://github.com/Impact123/CallAdmin/wiki/Plugin-API) and **prints messages to the server** once they are triggered.
 
 ### Test command
-This command was introduced in version 0.1.5, see [0.1.5's release news](https://forums.alliedmods.net/showpost.php?p=2368757&postcount=1378) for more information. 
+This command was made usable by non-developers in version 0.1.5, see [0.1.5's release news](https://forums.alliedmods.net/showpost.php?p=2368757&postcount=1378) for more information. 
 
 The test command can be used by typing `!calladmin_test` or `/calladmin_test` in chat or `sm_calladmin_test` in  the console. While all of these methods work, to get all the information you must use this as a rcon command in the server's console.
 
