@@ -16,7 +16,7 @@ This command was introduced in version 0.1.5, see [0.1.5's release news](https:/
 This commands lets [admins](https://github.com/Impact123/CallAdmin/wiki/Configure-Admins) handle calls.  
 Calls handled this way trigger a message which lets other admin know that the report was being handled.  
 
-The handling command can be used by typing `!calladmin_handle`, `!call_handle` or `/calladmin_handle`, `/calladmin_handle` in chat or by using `sm_call_handle` or `sm_calladmin_handle` in the console.
+The handling command can be used by typing `!calladmin_handle`, `!call_handle` or `/call_handle`, `/calladmin_handle` in chat or by using `sm_call_handle` or `sm_calladmin_handle` in the console.
 
 ### Reload command
 This command was introduced in version 0.1.5, see [0.1.5's release news](https://forums.alliedmods.net/showpost.php?p=2368757&postcount=1378) for more information. 
