@@ -1,4 +1,3 @@
-# Commands
 A list of commands and chat triggers of CallAdmin.
 
 
