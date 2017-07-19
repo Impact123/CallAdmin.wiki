@@ -15,14 +15,14 @@ Before you can install the Steam module you have to prepare some things.
 ## Installation
 1. Download the module and the messagebot extension from [the CallAdmin forum thread](https://forums.alliedmods.net/attachment.php?attachmentid=142515)
 2. Unzip the file, leave the directory structure as it is and upload all files into the .../addons/sourcemod directory on your game server
-2. Restart your server, change the map or manually load the plugin to create the configs 
-3. Edit the config(s) to your purposes
-4. Restart your server, change the map again or [reload them](https://github.com/Impact123/CallAdmin/wiki/Commands#reload-command-1) the config will be applied
-3. Open up `plugin.calladmin_steam.cfg` in your `.../cfg/sourcemod` folder  
+3. Restart your server, change the map or manually load the plugin to create the configs 
+4. Edit the config(s) to your purposes
+5. Restart your server, change the map again or [reload them](https://github.com/Impact123/CallAdmin/wiki/Commands#reload-command-1) the config will be applied
+6. Open up `plugin.calladmin_steam.cfg` in your `.../cfg/sourcemod` folder  
 4. Open up `calladmin_steam_steamidlist.cfg` in your `.../sourcemod/configs` folder and add all steamids/communityids of your admins or  
-6. Open up `calladmin_steam_groupidlist.cfg` in your `.../sourcemod/configs` folder and add the custom group name of your group(s) (optional)  
-7. Reload the plugin [or its configs](https://github.com/Impact123/CallAdmin/wiki/Commands#reload-command-1) in order to let the plugin reload the configs 
-8. [Test that everything works](https://github.com/Impact123/CallAdmin/wiki/Verify-Installation)
+7. Open up `calladmin_steam_groupidlist.cfg` in your `.../sourcemod/configs` folder and add the custom group name of your group(s) (optional)  
+8. Reload the plugin [or its configs](https://github.com/Impact123/CallAdmin/wiki/Commands#reload-command-1) in order to let the plugin reload the configs 
+9. [Test that everything works](https://github.com/Impact123/CallAdmin/wiki/Verify-Installation)
 
 ## Requirements
 * [The base CallAdmin plugin](https://github.com/Impact123/CallAdmin/wiki/Main-Plugin-Installation)
