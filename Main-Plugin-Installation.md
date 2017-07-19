@@ -10,6 +10,7 @@ The plugin provides all the features the modules are using and thus is needed fo
 6. Edit the config(s) to your purposes  
 9. Restart your server, change the map again or read below so the config will be applied  
 11. Install other [modules](https://github.com/Impact123/CallAdmin/wiki#installations)
+12. [Check that everything works]()
 
 ## Configuration files
 The plugin creates 2 config files.  
@@ -36,5 +37,3 @@ By reloading the plugin (modules which require the plugin would need to be unloa
 `sm plugins reload calladmin`
 
 Or by restarting the server
-
-The main config can be reloaded by either be executed
