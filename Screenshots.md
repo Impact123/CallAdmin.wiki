@@ -1,6 +1,6 @@
-We have captured some pictures for you.   
+We have captured some screenshots for you. These are quite old and were taken in 2013.    
 
-## Sourcemod inGame  
+## Sourcemod In-game  
   
 **Admins available**  
 ![Admins available](http://plugins.gugyclan.eu/calladmin/screenshots/calladmin_adminsavailable.jpg)  
@@ -30,7 +30,7 @@ We have captured some pictures for you.
 ![Spam Protection](http://plugins.gugyclan.eu/calladmin/screenshots/2013-03-20_00010.jpg)  
 
 
-## Client
+## Desktop client
   
 **Main Window**  
 ![Main Window](http://plugins.gugyclan.eu/calladmin/screenshots/Main.jpg)  
