@@ -9,8 +9,8 @@ Welcome to the CallAdmin Wiki!
     * See how to configure serverkeys
 * [**Troubleshooting**](https://github.com/Impact123/CallAdmin/wiki/Troubleshooting)  
     * Inspect and fix common problems
-* [**Pictures**](https://github.com/Impact123/CallAdmin/wiki/Pictures) 
-    * Look at some pictures to get an impression of the system
+* [**Screenshots**](https://github.com/Impact123/CallAdmin/wiki/Pictures) 
+    * Look at some Screenshots to get an impression of the system
 * [**Changelog**](https://github.com/Impact123/CallAdmin/wiki/Changelog)  
     * See what changed between versions 
 * [**Commands**](https://github.com/Impact123/CallAdmin/wiki/Commands)  
