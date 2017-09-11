@@ -15,7 +15,8 @@ If you want to see what has changed since the last release you can simply go and
 * `Plugin-Steam` Add missing call to clear recipients list on reload
 * `Plugin-Steam` Add info message to list recipients command when list is empty
 * `Plugin-Steam` Add info message to list recipients command when recipient is not in messagebot's list
-* `Plugin` Add check if client index is valid to ChatListener callback
+* `Plugin` Added check if client index is valid to ChatListener callback
+* `Plugin` Added russian phrases
 
 
 ## 0.1.5
