@@ -6,6 +6,9 @@ We make [our changes in the development branch](https://github.com/Impact123/Cal
 If you want to see what has changed since the last release you can simply go and [compare the master to the development branch](https://github.com/Impact123/CallAdmin/compare/master...development).  
 
 ## 0.1.6 (Unreleased)
+* `Plugin-Steam` Add missing checks to GetClientAuthId calls
+* `Plugin-Mysql` Add missing checks to GetClientAuthId calls
+* `Plugin-Ts3` Add missing checks to GetClientAuthId calls
 * `Plugin-Mysql` Decrease entry pruning timer from 600 to 60 seconds
 * `Whole system` Move includes to include directory and add all external dependencies
 * `Plugin` Update hostip to ip conversion logic
