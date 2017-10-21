@@ -134,4 +134,4 @@ If you have questions, suggestions or critique you are invited to ask us!.
 
 
 ## Online documentation
-You can find the Doxygen API documentation of the main include file [here](http://plugins.gugyclan.eu/calladmin/dox/calladmin_8inc.html)  
+You can find an outdated Doxygen API documentation of the main include file [here](http://plugins.gugyclan.eu/calladmin/dox/calladmin_8inc.html)  
