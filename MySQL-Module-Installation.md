@@ -22,7 +22,7 @@ Here's an example of how the entry in the ```databases.cfg``` should look like
 ```sourcepawn
 "CallAdmin"
 {
-    "driver"            "default"
+    "driver"            "mysql"
     "host"              "yourhost.com"
     "database"          "CallAdmin"
     "user"              "CallAdmin"
