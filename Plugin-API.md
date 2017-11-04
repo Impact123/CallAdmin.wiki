@@ -20,7 +20,7 @@ Here is an example.
 #define CALLADMIN_AVAILABLE()      (LibraryExists("calladmin"))
 
 
-public OnPluginStart()
+public void OnPluginStart()
 {
 	if (CALLADMIN_AVAILABLE())
 	{
@@ -38,7 +38,7 @@ If your module wants to use a native added in v0.2.0 and the api-version is belo
 We suggest that you check if a native exists before you try to use it, here is an example.  
 
 ```sourcepawn
-public OnPluginStart()
+public void OnPluginStart()
 {
 	if (NativeExists("CallAdmin_GetHostIP"))
 	{
@@ -47,7 +47,7 @@ public OnPluginStart()
 }
 
 
-stock NativeExists(const String:name[])
+stock bool NativeExists(const char[] name)
 {
 	return (GetFeatureStatus(FeatureType_Native, name) == FeatureStatus_Available);
 }
@@ -58,7 +58,7 @@ stock NativeExists(const String:name[])
 Lets pretend you want to only allow players with a specific flag or override to report another player.  
 
 ```sourcepawn
-public Action:CallAdmin_OnReportPre(client, target, const String:reason[])
+public Action CallAdmin_OnReportPre(int client, int target, const char[] reason)
 {
 	// Client doesn't have the permission we want
 	if (!CheckCommandAccess(client, "my_immunity_override", ADMFLAG_GENERIC, false))
@@ -77,7 +77,7 @@ Just be sure that you check if the caller is `REPORTER_CONSOLE`, see the existin
 Lets pretend you want to send an email when a report was sent.  
 
 ```sourcepawn
-public CallAdmin_OnReportPost(client, target, const String:reason[])
+public void CallAdmin_OnReportPost(int client, int target, const char[] reason)
 {
 	// Send this data to an email address
 }
@@ -90,7 +90,7 @@ Just be sure that you check if the caller is `REPORTER_CONSOLE`, see the existin
 Lets pretend you want to add immunity for admins, so they can't be selected within the client selection menu.  
 
 ```sourcepawn
-public Action:CallAdmin_OnDrawTarget(client, target)
+public Action CallAdmin_OnDrawTarget(int client, int target)
 {
 	// Target has permissions
 	if (CheckCommandAccess(target, "my_immunity_override", ADMFLAG_GENERIC, false))
@@ -107,9 +107,9 @@ Since v0.1.3 you can initiate own report calls which will be forwarded to all mo
 Because none of the modules use this functionality yet, we show you an example.  
 
 ```sourcepawn
-SomeCoolFunction(client, target, const String:reason[])
+void SomeCoolFunction(int client, int target, const char[] reason)
 {
-	new bool:success;
+	bool success;
 	
 	// It's important that we set the client to REPORTER_CONSOLE if it's not a real client
 	// You should go ahead and enhance this check, for the sake of this example it's okay
@@ -129,5 +129,5 @@ SomeCoolFunction(client, target, const String:reason[])
 
 ## Further reading
 You can take a look at our `calladmin_test.sp` file to see some more examples (it doesn't cover all functions though).  
-The best you can do is taking a look at our existing modules and see how we use the api, you should also take a look at the includefile.  
-If you have questions, suggestions or critique you are invited to ask us!.
+The best way is to take a look at [the include file](https://github.com/Impact123/CallAdmin/blob/development/gameserver/include/calladmin.inc). You can also  our existing modules and see how we use the api.   
+If you have questions, suggestions or critique you are invited to let us know!.
