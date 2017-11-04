@@ -22,7 +22,7 @@ The reasons config lies in the `.../addons/sourcemod/configs` folder and is name
 ### Main config
 The main config can simply be executed
 
-`exec plugin.calladmin.cfg`
+`exec sourcemod/plugin.calladmin.cfg`
 
 Single convars can also be changed directly via the command line
 
