@@ -1,5 +1,14 @@
 A list of commands and chat triggers of CallAdmin.
 
+## Command introduction
+Commands such as `!calladmin` or `/calladmin` that you can use in the game's chat are generally known as [chat triggers](https://wiki.alliedmods.net/Commands_(SourceMod_Scripting)#Chat_Triggers).  
+When a plugins creates a command sourcemod automatically registers chat triggers for it. If the command is prefixed with  `sm` like `sm_calladmin` it can be omitted.  
+
+| Registered command  | Console command | Chat triggers                                     |
+| ------------------- | --------------- | ------------------------------------------------- |
+| sm_calladmin        | sm_calladmin    | !calladmin, /calladmin, /sm_calladmin, /calladmin |
+| sm_call             | sm_call         | !call, /call, /sm_call, /call                     |
+
 
 ## Main Plugin
 Most of the commands trigger actions that the modules catch and act upon.  
