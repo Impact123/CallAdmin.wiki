@@ -13,14 +13,14 @@ If you want to see what has changed since the last release you can simply go and
 * `Plugin-Mysql` Decrease entry pruning timer from 600 to 60 seconds
 * `Whole system` Move includes to include directory and add all external dependencies
 * `Plugin` Update hostip to ip conversion logic
-* `Plugin-Steam` Add feature to list local recipient list
+* `Plugin-Steam` Add feature to [list local recipient list](https://github.com/Impact123/CallAdmin/wiki/Commands#listing-recipients)
 * `Plugin-Steam` Fix that reasons list isn't cleared on reload
 * `Whole system` Replace PrintToClient and PrintToServer with ReplyToCommand inside command callbacks
 * `Plugin-Steam` Add missing call to clear recipients list on reload
 * `Plugin-Steam` Add info message to list recipients command when list is empty
 * `Plugin-Steam` Add info message to list recipients command when recipient is not in messagebot's list
-* `Plugin` Added check if client index is valid to ChatListener callback
-* `Plugin` Added russian phrases
+* `Plugin` Add check if client index is valid to ChatListener callback
+* `Plugin` Add russian phrases
 
 
 ## 0.1.5
