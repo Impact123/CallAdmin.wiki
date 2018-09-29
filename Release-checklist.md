@@ -1,5 +1,3 @@
-## Release Checklist
-
 * Is the version tagged?
 * Is it merged to master?
 * Are the updater files updated?
