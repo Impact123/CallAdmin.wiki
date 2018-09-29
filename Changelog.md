@@ -7,6 +7,7 @@ If you want to see what has changed since the last release you can simply go and
 
 ## 0.1.6 (Unreleased)
 * `Plugin-Steam` Switch from sockets to system2 to fetch group members with HTTPS
+* `Plugin-Ts3` Switch from sockets to system2 to fetch group members with HTTPS
 * `Plugin-Steam` Add missing checks to GetClientAuthId calls
 * `Plugin-Mysql` Add missing checks to GetClientAuthId calls
 * `Plugin-Ts3` Add missing checks to GetClientAuthId calls
