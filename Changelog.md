@@ -23,6 +23,8 @@ If you want to see what has changed since the last release you can simply go and
 * `Plugin` Add check if client index is valid to ChatListener callback
 * `Plugin` Add russian phrases
 
+[Compare changes from 0.1.5 to 0.1.6](https://github.com/Impact123/CallAdmin/compare/0.1.5...0.1.6)
+
 
 ## 0.1.5
 * `Whole system` Ported all plugins and include files to transitional syntax introduced with sourcemod 1.7
