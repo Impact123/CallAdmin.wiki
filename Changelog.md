@@ -5,7 +5,7 @@ We don't push to master often.
 We make [our changes in the development branch](https://github.com/Impact123/CallAdmin/commits/development) and merge it into master on release.    
 If you want to see what has changed since the last release you can simply go and [compare the master to the development branch](https://github.com/Impact123/CallAdmin/compare/master...development).  
 
-## 0.1.6 (Unreleased)
+## 0.1.6
 * `Plugin-Steam` Switch from sockets to system2 to fetch group members with HTTPS
 * `Plugin-Ts3` Switch from sockets to system2 to fetch group members with HTTPS
 * `Plugin-Steam` Add missing checks to GetClientAuthId calls
