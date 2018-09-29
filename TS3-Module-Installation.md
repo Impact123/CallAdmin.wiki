@@ -37,3 +37,4 @@ If you know a better way, please let us know ;)
 * [The base CallAdmin plugin](https://github.com/Impact123/CallAdmin/wiki/Main-Plugin-Installation)
 * [The calladmin TS3 webscript](https://github.com/Impact123/CallAdmin/wiki/Webscript-Installation)
 * The [Socket extension](http://forums.alliedmods.net/showthread.php?t=67640)
+* **_Versions >= 0.1.6_** The [System2 extension](https://forums.alliedmods.net/showthread.php?t=146019) replaces the socket extension
