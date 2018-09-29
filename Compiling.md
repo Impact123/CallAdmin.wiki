@@ -21,5 +21,5 @@ The steam module has the following additional dependencies.
 ### MessageBot
 [MessageBot](https://github.com/popoklopsi/MessageBot) is used to send messages via steam.
 
-### Socket
-[Socket](https://forums.alliedmods.net/showthread.php?t=67640) is used to fetch members from steam groups.
+### System2
+[System2](https://forums.alliedmods.net/showthread.php?t=146019) is used to fetch members from steam groups.
