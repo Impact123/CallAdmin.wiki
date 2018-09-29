@@ -41,3 +41,5 @@ Welcome to the CallAdmin Wiki!
     * A simple wrapper to blacklist players or make them immune to calls
 * [**Compiling CallAdmin**](https://github.com/Impact123/CallAdmin/wiki/Compiling)  
     * A brief overview on where to get dependencies and how to compile CallAdmin
+* [**Releasing CallAdmin**](https://github.com/Impact123/CallAdmin/wiki/Releasing)  
+    * A checklist before releasing CallAdmin
