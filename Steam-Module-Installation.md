@@ -28,7 +28,7 @@ Before you can install the Steam module you have to prepare some things.
 * [The base CallAdmin plugin](https://github.com/Impact123/CallAdmin/wiki/Main-Plugin-Installation)
 * The [Socket extension](http://forums.alliedmods.net/showthread.php?t=67640)
 * The [MessageBot extension](https://forums.alliedmods.net/attachment.php?attachmentid=142515)
-* **_Versions >= 0.1.6_** The [System2 extension](https://forums.alliedmods.net/showthread.php?t=146019)
+* **_Versions >= 0.1.6_** The [System2 extension](https://forums.alliedmods.net/showthread.php?t=146019) replaces the socket extension
 
 ## Notes
 If your admins are in the group, you don't have to add their steamids to the list, it would be redundant.  
