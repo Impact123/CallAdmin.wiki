@@ -54,7 +54,7 @@ A reload trigger does a few things:
 The reload command can be used by typing `!calladmin_steam_reload` or `/calladmin_steam_reload` in chat or `sm_calladmin_steam_reload` in  the console.
 
 ### Listing recipients
-This command will be introduced in the upcoming version 0.1.6. You can get this feature by using a development version.   
+This command was introduced in version 0.1.6. 
  
 Admins that are stored inside messagebot's list are called recipients. The following command lets [admins](https://github.com/Impact123/CallAdmin/wiki/Configure-Admins) view these  
 
