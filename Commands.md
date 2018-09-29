@@ -6,8 +6,8 @@ When a plugins creates a command sourcemod automatically registers chat triggers
 
 | Registered command  | Console command | Chat triggers                                     |
 | ------------------- | --------------- | ------------------------------------------------- |
-| sm_calladmin        | sm_calladmin    | !calladmin, /calladmin, /sm_calladmin, /calladmin |
-| sm_call             | sm_call         | !call, /call, /sm_call, /call                     |
+| sm_calladmin        | sm_calladmin    | !calladmin, /calladmin, /sm_calladmin, /sm_calladmin |
+| sm_call             | sm_call         | !call, /call, /sm_call, /sm_call                     |
 
 
 ## Main Plugin
