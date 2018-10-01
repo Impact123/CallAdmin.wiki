@@ -24,6 +24,7 @@ If you want to see what has changed since the last release you can simply go and
 * `Plugin` Add russian phrases
 
 [Compare changes from 0.1.5 to 0.1.6](https://github.com/Impact123/CallAdmin/compare/0.1.5...0.1.6)
+[Release notes](https://forums.alliedmods.net/showpost.php?p=2617369&postcount=1762)
 
 
 ## 0.1.5
@@ -56,6 +57,7 @@ If you want to see what has changed since the last release you can simply go and
 * `Webscript-Ts3` Add support for muted channels
 
 [Compare changes from 0.1.4 to 0.1.5](https://github.com/Impact123/CallAdmin/compare/0.1.4...0.1.5)
+[Release notes](https://forums.alliedmods.net/showpost.php?p=2368757&postcount=1378)
 
 ## 0.1.4
 * `Plugin` Updated translation
@@ -75,6 +77,7 @@ If you want to see what has changed since the last release you can simply go and
 * `Webscript-Rss` Added RSS webscript
 
 [Compare changes from 0.1.3 to 0.1.4](https://github.com/Impact123/CallAdmin/compare/0.1.3...0.1.4)
+[Release notes](https://forums.alliedmods.net/showpost.php?p=2093865&postcount=454)
 
 ## 0.1.3
 * `Plugin` Added command `sm_calladmin` as an alternative to `sm_call`
@@ -102,6 +105,7 @@ If you want to see what has changed since the last release you can simply go and
 * `Webscript` Added support for serverkeys
 
 [Compare changes from 0.1.2A to 0.1.3](https://github.com/Impact123/CallAdmin/compare/0.1.2A...0.1.3)
+[Release notes](https://forums.alliedmods.net/showpost.php?p=1985704&postcount=215)
 
 ## 0.1.2A
 * `Plugin` Fixing bug that no clients are available  
