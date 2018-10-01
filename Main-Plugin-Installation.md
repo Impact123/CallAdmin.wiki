@@ -1,7 +1,7 @@
 The main plugin is the brain of CallAdmin.  
 The plugin provides all the features the modules are using and thus is needed for all of them.  
 
-While an older version may work, **CallAdmin's officially supported sourcemod version is 1.8+**
+While an older version may work, **CallAdmin's officially supported sourcemod version is 1.9+**
 
 ## Installation
 1. Download the plugin from [the CallAdmin forum thread](http://forums.alliedmods.net/attachment.php?attachmentid=122306)
