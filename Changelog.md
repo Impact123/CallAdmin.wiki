@@ -6,10 +6,11 @@ We make [our changes in the development branch](https://github.com/Impact123/Cal
 If you want to see what has changed since the last release you can simply go and [compare the master to the development branch](https://github.com/Impact123/CallAdmin/compare/master...development).  
 
 ## 0.1.8 (dev)
+* `Plugin-Steam` [Make system2 dependency optional](https://github.com/Impact123/CallAdmin/commit/f736c9e21bd728b0b6834faf29a7f1a791975ccc)
 
 
 ## 0.1.7
-* `Plugin-Ts3` [Fix bug where reason is empty](https://github.com/Impact123/CallAdmin/commit/5a5120dbd30992fc7ac372ce2c4af5424de8f507)
+* `Plugin-Ts3` [Fix `bug where reason is empty](https://github.com/Impact123/CallAdmin/commit/5a5120dbd30992fc7ac372ce2c4af5424de8f507)
 
 [Compare changes from 0.1.6 to 0.1.7](https://github.com/Impact123/CallAdmin/compare/0.1.6...0.1.7)  
 
