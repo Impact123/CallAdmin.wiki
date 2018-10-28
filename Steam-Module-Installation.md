@@ -33,5 +33,5 @@ Before you can install the Steam module you have to prepare some things.
 ## Notes
 * If your admins are in the group, you don't have to add their steamids to the steamid list file, it would be redundant.  
 * Currently there is a hardcoded limit of 150 people for each list.   
-* [Limited accounts](https://support.steampowered.com/kb_article.php?ref=3330-IAGK-7663) have certain restrictions, and are not officially supported, using a normal accounts is advised.
-* You need to ass the bot as friend because it can only accept feiend requests, not send them.
+* [Limited accounts](https://support.steampowered.com/kb_article.php?ref=3330-IAGK-7663) have certain restrictions, and are not officially supported, upgrading it to a normal accounts is advised.
+* You need to ass the bot as friend because it can only accept friend requests, not send them.
