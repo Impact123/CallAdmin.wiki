@@ -5,11 +5,11 @@ The Steam module allows you to forward calls to your admins via steam messages.
 Before you can install the Steam module you have to prepare some things.  
 
 1. Create a new Steam account (we call this the bot account for reference)
-2. Login in your bot account and disable Steamguard (Settings -> Account -> Manage Steamguard account security -> Disable Steamguard)
+2. Log into your bot account and disable Steam guard (Settings -> Account -> Manage Steam guard account security -> Disable Steam guard)
 3. Log out of the bot account
-4. Login to your main account and add your bot account
-5. Tell your admins to add the bot account too
-6. Create a steamgroup which can only be joined by explicite invite (optional)
+4. Log into your main account and add your bot account as a friend
+5. Tell your admins to add the bot account as a friend too
+6. Create a steam group which can only be joined by explicite invite (optional)
 7. Invite all your admins into this group (optional)
 
 ## Installation
@@ -31,5 +31,7 @@ Before you can install the Steam module you have to prepare some things.
 * **_Versions >= 0.1.6_** The [System2 extension](https://forums.alliedmods.net/showthread.php?t=146019) replaces the socket extension
 
 ## Notes
-If your admins are in the group, you don't have to add their steamids to the list, it would be redundant.  
-Currently there is a hardcoded limit of 150 people for each list.   
+* If your admins are in the group, you don't have to add their steamids to the steamid list file, it would be redundant.  
+* Currently there is a hardcoded limit of 150 people for each list.   
+* [Limited accounts](https://support.steampowered.com/kb_article.php?ref=3330-IAGK-7663) have certain restrictions, and are not officially supported, using a normal accounts is advised.
+* You need to ass the bot as friend because it can only accept feiend requests, not send them.
