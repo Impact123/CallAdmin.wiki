@@ -15,14 +15,14 @@ These dependencies are required for all plugins and/or modules
 [Updater](https://forums.alliedmods.net/showthread.php?t=169095) is used to automatically update the plugin on servers where it's installed.
 
 ## Calladmin Ts3-Module
-The steam module has the following additional dependencies.  
+The ts3 module has the following additional dependencies.  
 
 ### System2
 [System2](https://forums.alliedmods.net/showthread.php?t=146019) is used to get trackers from the web scripts.
 
 
 ## Calladmin Steam-Module
-The ts3 module has the following additional dependencies.  
+The steam module has the following additional dependencies.  
 
 ### MessageBot
 [MessageBot](https://github.com/popoklopsi/MessageBot) is used to send messages via steam.
