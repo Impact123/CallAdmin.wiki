@@ -22,7 +22,7 @@ The steam module has the following additional dependencies.
 
 
 ## Calladmin Steam-Module
-The steam module has the following additional dependencies.  
+The ts3 module has the following additional dependencies.  
 
 ### MessageBot
 [MessageBot](https://github.com/popoklopsi/MessageBot) is used to send messages via steam.
