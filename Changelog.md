@@ -9,6 +9,7 @@ If you want to see what has changed since the last release you can simply go and
 * `Plugin-Steam` [Make system2 dependency optional](https://github.com/Impact123/CallAdmin/commit/f736c9e21bd728b0b6834faf29a7f1a791975ccc)
 * `Plugin-Steam` [Add support for new MessageBot version](https://github.com/Impact123/CallAdmin/commit/0645c19b9fdbc0b6cb2a8d2cf3d754c9a07093b9)
 * `Plugin-Steam` [Move convar related code from OnPluginStart to OnConfigsExecuted](https://github.com/Impact123/CallAdmin/commit/00e019b51b6ad9c8243771e01bff65e7e972b6c9)
+* `Plugin` [Fix that getting an empty client select menu counts as report](https://github.com/Impact123/CallAdmin/commit/5826023458b9d7ffb5a4ff8abdccf6f5138c817a)
 
 
 ## 0.1.7
