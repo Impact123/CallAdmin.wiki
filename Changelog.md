@@ -13,7 +13,7 @@ If you want to see what has changed since the last release you can simply go and
 
 
 ## 0.1.7
-* `Plugin-Ts3` [Fix `bug where reason is empty](https://github.com/Impact123/CallAdmin/commit/5a5120dbd30992fc7ac372ce2c4af5424de8f507)
+* `Plugin-Ts3` [Fix bug where reason is empty](https://github.com/Impact123/CallAdmin/commit/5a5120dbd30992fc7ac372ce2c4af5424de8f507)
 
 [Compare changes from 0.1.6 to 0.1.7](https://github.com/Impact123/CallAdmin/compare/0.1.6...0.1.7)  
 [Release notes](https://forums.alliedmods.net/showpost.php?p=2618013&postcount=1763)
