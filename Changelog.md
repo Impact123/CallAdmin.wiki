@@ -5,7 +5,7 @@ We don't push to master often.
 We make [our changes in the development branch](https://github.com/Impact123/CallAdmin/commits/development) and merge it into master on release.    
 If you want to see what has changed since the last release you can simply go and [compare the master to the development branch](https://github.com/Impact123/CallAdmin/compare/master...development).  
 
-## 0.1.8 (dev)
+## 0.1.8
 * `Plugin-Steam` [Make system2 dependency optional](https://github.com/Impact123/CallAdmin/commit/f736c9e21bd728b0b6834faf29a7f1a791975ccc)
 * `Plugin-Steam` [Add support for new MessageBot version](https://github.com/Impact123/CallAdmin/commit/0645c19b9fdbc0b6cb2a8d2cf3d754c9a07093b9)
 * `Plugin-Steam` [Move convar related code from OnPluginStart to OnConfigsExecuted](https://github.com/Impact123/CallAdmin/commit/00e019b51b6ad9c8243771e01bff65e7e972b6c9)
