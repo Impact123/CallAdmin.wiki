@@ -6,7 +6,7 @@ We make [our changes in the development branch](https://github.com/Impact123/Cal
 If you want to see what has changed since the last release you can simply go and [compare the master to the development branch](https://github.com/Impact123/CallAdmin/compare/master...development).  
 
 ## 0.1.9 (dev)
-
+* `Plugin-Steam` [Add additional check for existence of the 'System2_URLEncode' native](https://github.com/Impact123/CallAdmin/commit/4ebdf969a6be8a9d97e52ec3a23fc6ab25e8d1af)
 
 ## 0.1.8
 * `Plugin-Steam` [Make system2 dependency optional](https://github.com/Impact123/CallAdmin/commit/f736c9e21bd728b0b6834faf29a7f1a791975ccc)
