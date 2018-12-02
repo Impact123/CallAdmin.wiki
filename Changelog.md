@@ -8,6 +8,7 @@ If you want to see what has changed since the last release you can simply go and
 ## 0.1.9 (dev)
 * `Plugin-Steam` [Add additional check for existence of the 'System2_URLEncode' native](https://github.com/Impact123/CallAdmin/commit/4ebdf969a6be8a9d97e52ec3a23fc6ab25e8d1af)
 * `Plugin-Steam` [Add support for recipient list shuffling ](https://github.com/Impact123/CallAdmin/commit/b9ec1268b91d047cf49c2668cd568e92f884434e)
+* `Plugin` [Build log file path for CallAdmin_LogMessage in AskPluginLoad2 instead of OnPluginStart](https://github.com/Impact123/CallAdmin/commit/fe60a5e23b5a47d45af531b54d9c3551e548c5e4)
 
 ## 0.1.8
 * `Plugin-Steam` [Make system2 dependency optional](https://github.com/Impact123/CallAdmin/commit/f736c9e21bd728b0b6834faf29a7f1a791975ccc)
