@@ -56,7 +56,7 @@ The configs can be found at `include/app.config.php` and `ts3/include/app.config
 
 
 # Logs
-Since version `0.1.4` the main plugin and all modules log to `sourcemod/logs/calladmin.log`, the messagebot extension also logs into `sourcemod/logs/error_*.log` and if debugging is enabled into `sourcemod/logs/L*.log` too.
+Since version `0.1.4` the main plugin and all official modules log to `sourcemod/logs/calladmin.log`, the messagebot extension also logs into `sourcemod/logs/error_*.log` and if debugging is enabled into `sourcemod/logs/L*.log` too.
 
 
 # Misc
