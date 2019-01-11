@@ -25,8 +25,8 @@ Here's an example of how the entry in the ```databases.cfg``` should look like
     "driver"            "mysql"
     "host"              "yourhost.com"
     "database"          "CallAdmin"
-    "user"              "CallAdmin"
-    "pass"              ""
+    "user"              "YourUser"
+    "pass"              "YourPassword"
 }
 ```
 **The Name is case sensitive**. If the `CallAdmin` entry is missing the `default` entry is used.
