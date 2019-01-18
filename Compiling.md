@@ -2,7 +2,7 @@ CallAdmin depends on code from the projects listed below for its functionality.
 The repository already contains all the dependencies needed to compile so you can compile directly from the source code.  
 Please read the [Compiling SourceMod Plugins wiki page](https://wiki.alliedmods.net/Compiling_SourceMod_Plugins) before you continue.  
 
-CallAdmin needs to be compiled with at least Sourcemod 1.7. We currently use [snapshots](http://www.sourcemod.net/snapshots.php) of the stable 1.9 and dev 1.10 branches.  
+CallAdmin needs to be compiled with at least Sourcemod 1.9. We currently use [snapshots](http://www.sourcemod.net/snapshots.php) of the stable 1.9 and dev 1.10 branches.  
 We recommend you **use the stable 1.9 branch**, that's what we currently use for [releases](https://github.com/Impact123/CallAdmin/releases).
 
 ## All plugins
