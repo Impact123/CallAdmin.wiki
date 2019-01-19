@@ -10,6 +10,9 @@ If you want to see what has changed since the last release you can simply go and
 * `Plugin-Steam` [Add support for recipient list shuffling ](https://github.com/Impact123/CallAdmin/commit/b9ec1268b91d047cf49c2668cd568e92f884434e)
 * `Plugin` [Build log file path for CallAdmin_LogMessage in AskPluginLoad2 instead of OnPluginStart](https://github.com/Impact123/CallAdmin/commit/fe60a5e23b5a47d45af531b54d9c3551e548c5e4)
 * `Plugin-Mysql` [Update mysql module: Replace database escapes with db.Format(), Don't cache server data retrieved via CallAdmin, fetch when needed](https://github.com/Impact123/CallAdmin/commit/ae11e25d199d38d1c0585e99dd05d9fc74730c13)
+* `Plugin-Mysql` [Add a check after connecting for the dbi driver and fail if it's not mysql](https://github.com/Impact123/CallAdmin/commit/e291dacae37b8f74b3aed505e9d551e61c85756b)
+* `Plugin-Usermanager` [Add simplified chinese translation](https://github.com/Impact123/CallAdmin/commit/7619c59f7779c9497b5f3a01cf9c647b4af3314f)
+* `Webscript-Ts3` [Update TeamSpeak3 Library to 1.1.33](https://github.com/Impact123/CallAdmin/commit/5806efa6a5156f1342f5c7bb1be286ff4ed5f24a)
 
 ## 0.1.8
 * `Plugin-Steam` [Make system2 dependency optional](https://github.com/Impact123/CallAdmin/commit/f736c9e21bd728b0b6834faf29a7f1a791975ccc)
