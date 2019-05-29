@@ -14,6 +14,7 @@ If you want to see what has changed since the last release you can simply go and
 * `Plugin-Usermanager` [Add simplified chinese translation](https://github.com/Impact123/CallAdmin/commit/7619c59f7779c9497b5f3a01cf9c647b4af3314f)
 * `Webscript-Ts3` [Update TeamSpeak3 Library to 1.1.33](https://github.com/Impact123/CallAdmin/commit/5806efa6a5156f1342f5c7bb1be286ff4ed5f24a)
 * `Plugin` [Show recently reported players as a disabled menu item](https://github.com/Impact123/CallAdmin/commit/9cf8cea12ae3d751d0c9f8ad305568e44b921ec1)
+* `Plugin` [Add new admin action option to notify in addition to reporting](https://github.com/Impact123/CallAdmin/commit/453e6f1c5f3bb5654c829502775ecd07c9e41e6e)
 
 ## 0.1.8
 * `Plugin-Steam` [Make system2 dependency optional](https://github.com/Impact123/CallAdmin/commit/f736c9e21bd728b0b6834faf29a7f1a791975ccc)
