@@ -18,10 +18,10 @@ Before you can install the Steam module you have to prepare some things.
 3. Restart your server, change the map or manually load the plugin to create the configs 
 4. Edit the config(s) to your purposes
 5. Restart your server, change the map again or [reload them](https://github.com/Impact123/CallAdmin/wiki/Commands#reload-command-1) the config will be applied
-6. Open up `plugin.calladmin_steam.cfg` in your `.../cfg/sourcemod` folder  
-4. Open up `calladmin_steam_steamidlist.cfg` in your `.../sourcemod/configs` folder and add all steamids/communityids of your admins or  
-7. Open up `calladmin_steam_groupidlist.cfg` in your `.../sourcemod/configs` folder and add the custom group name of your group(s) (optional)  
-8. Reload the plugin [or its configs](https://github.com/Impact123/CallAdmin/wiki/Commands#reload-command-1) in order to let the plugin reload the configs 
+6. Open up `plugin.calladmin_steam.cfg` in your `.../cfg/sourcemod` folder and configure it  
+7. Open up `calladmin_steam_steamidlist.cfg` in your `.../sourcemod/configs` folder and add all steamids/communityids of your admins or  
+8. Open up `calladmin_steam_groupidlist.cfg` in your `.../sourcemod/configs` folder and add the custom group name of your group(s) (optional)  
+9. Reload the plugin [or its configs](https://github.com/Impact123/CallAdmin/wiki/Commands#reload-command-1) in order to let the plugin reload the configs 
 9. [Test that everything works](https://github.com/Impact123/CallAdmin/wiki/Verify-Installation)
 
 ## Requirements
