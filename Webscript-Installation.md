@@ -6,3 +6,6 @@ The web scripts can be used in conjunction with the Desktop client and require t
 3. Open the `include/app.config.php` file, edit the database settings and [set a key](https://github.com/Impact123/CallAdmin/wiki/Serverkeys)
 4. (Optional) Read about [the rss script](https://forums.alliedmods.net/showpost.php?p=2040580&postcount=324) and how you can use it.
 5. (Optional) Open the `ts3/include/app.config.php` file, edit the ts3 server connection settings and [set a key](https://github.com/Impact123/CallAdmin/wiki/Serverkeys)
+
+## Required extensions
+ - bcadd
