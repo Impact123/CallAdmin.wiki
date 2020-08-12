@@ -16,6 +16,9 @@ If you want to see what has changed since the last release you can simply go and
 * `Plugin` [Show recently reported players as a disabled menu item](https://github.com/Impact123/CallAdmin/commit/9cf8cea12ae3d751d0c9f8ad305568e44b921ec1)
 * `Plugin` [Add new admin action option to notify in addition to reporting](https://github.com/Impact123/CallAdmin/commit/453e6f1c5f3bb5654c829502775ecd07c9e41e6e)
 * `Plugin-Ts3` [Allow client poking](https://github.com/Impact123/CallAdmin/commit/4a5855b260a9e7059d32917a150e668c3594d669)
+* `Plugin-Mysql`/`Webscripts` [Use utf8mb4](https://github.com/Impact123/CallAdmin/commit/f480ef3c6300b1e933fd19bbb023f018e07a3e69)
+* `Webscripts` [Add initial cors support](https://github.com/Impact123/CallAdmin/commit/480f7a047bb65c7ce0d9fc75f90ce5439e947a2f)
+* `Webscripts`[Replace app.config.php files with app.config.example.php](https://github.com/Impact123/CallAdmin/commit/bec7a6dcd166bc460dda9bf740841b7f987391c2)
 
 ## 0.1.8
 * `Plugin-Steam` [Make system2 dependency optional](https://github.com/Impact123/CallAdmin/commit/f736c9e21bd728b0b6834faf29a7f1a791975ccc)
