@@ -49,7 +49,7 @@ public void OnPluginStart()
 
 stock bool NativeExists(const char[] name)
 {
-	return (GetFeatureStatus(FeatureType_Native, name) == FeatureStatus_Available);
+	return (CanTestFeatures() && GetFeatureStatus(FeatureType_Native, name) == FeatureStatus_Available);
 }
 ```
 
