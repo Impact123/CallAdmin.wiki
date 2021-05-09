@@ -19,6 +19,7 @@ If you want to see what has changed since the last release you can simply go and
 * `Plugin-Mysql`/`Webscripts` [Use utf8mb4](https://github.com/Impact123/CallAdmin/commit/f480ef3c6300b1e933fd19bbb023f018e07a3e69)
 * `Webscripts` [Add initial cors support](https://github.com/Impact123/CallAdmin/commit/480f7a047bb65c7ce0d9fc75f90ce5439e947a2f)
 * `Webscripts`[Replace app.config.php files with app.config.example.php](https://github.com/Impact123/CallAdmin/commit/bec7a6dcd166bc460dda9bf740841b7f987391c2)
+* `Plugin-Test` [Multiple enhancements](https://github.com/Impact123/CallAdmin/commit/3c27d5f5f3d662c2486ee9d5525cd3beec88565f)
 
 ## 0.1.8
 * `Plugin-Steam` [Make system2 dependency optional](https://github.com/Impact123/CallAdmin/commit/f736c9e21bd728b0b6834faf29a7f1a791975ccc)
