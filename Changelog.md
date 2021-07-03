@@ -20,6 +20,7 @@ If you want to see what has changed since the last release you can simply go and
 * `Webscripts` [Add initial cors support](https://github.com/Impact123/CallAdmin/commit/480f7a047bb65c7ce0d9fc75f90ce5439e947a2f)
 * `Webscripts`[Replace app.config.php files with app.config.example.php](https://github.com/Impact123/CallAdmin/commit/bec7a6dcd166bc460dda9bf740841b7f987391c2)
 * `Plugin-Test` [Multiple enhancements](https://github.com/Impact123/CallAdmin/commit/3c27d5f5f3d662c2486ee9d5525cd3beec88565f)
+* `Plugin-Ts3` [Fix sServerIP's size being too small](https://github.com/Impact123/CallAdmin/commit/9764cd89048caba96e3ae9e728d7af23fce26335)
 
 ## 0.1.8
 * `Plugin-Steam` [Make system2 dependency optional](https://github.com/Impact123/CallAdmin/commit/f736c9e21bd728b0b6834faf29a7f1a791975ccc)
