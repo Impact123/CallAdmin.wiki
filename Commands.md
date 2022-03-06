@@ -67,10 +67,10 @@ It hooks all of [CallAdmin's forwards](https://github.com/Impact123/CallAdmin/wi
 ### Test command
 This command was made usable by non-developers in version 0.1.5, see [0.1.5's release news](https://forums.alliedmods.net/showpost.php?p=2368757&postcount=1378) for more information. 
 
-The test command can be used by typing `!calladmin_test` or `/calladmin_test` in chat or `calladmin_test` in  the console. While all of these methods work, to get all the information you must use this as a rcon command in the server's console.
+The test command can be used by typing `!calladmin_test` or `/calladmin_test` in chat or `calladmin_test` in  the console. While all of these methods work, to get all the information you must use this as a rcon command in the server's console or monitor the server's console while using it.
 
 It does a few things:
-  * Generates a random reason and reports the client (if called by a client in-game) which called the command
+  * Generates a random reason and reports the client (**if called by a client in-game**) which called the command
   * Prints the current tracker count to the server's console
   * Logs a message "loggingtest"
 
